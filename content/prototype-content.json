@@ -1,0 +1,4961 @@
+{
+  "schemaVersion": "2.1.0",
+  "datasetId": "dataset:grayscale-prototype-v1",
+  "sources": [
+    {
+      "sourceId": "source:scenario-v2",
+      "sourceType": "repository",
+      "canonicalLocator": "SCENARIO.md",
+      "publisherOrOwner": "초정밀모델제어학회",
+      "retrievedAt": "2026-08-21T00:02:36+09:00",
+      "preciseLocators": [
+        "Scroll model",
+        "Seven-beat storyboard",
+        "Handoff grammar",
+        "Responsive and reduced-motion rules"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.scenario-v2.validation"
+    },
+    {
+      "sourceId": "source:html-forms",
+      "sourceType": "web",
+      "canonicalLocator": "https://html.spec.whatwg.org/multipage/forms.html",
+      "publisherOrOwner": "WHATWG",
+      "retrievedAt": "2026-08-21T00:02:36+09:00",
+      "preciseLocators": [
+        "§4.10.1 Introduction",
+        "§4.10.1.1 Writing a form's user interface"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.html-forms.validation"
+    },
+    {
+      "sourceId": "source:rfc9110",
+      "sourceType": "publication",
+      "canonicalLocator": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "publisherOrOwner": "IETF",
+      "retrievedAt": "2026-08-21T00:02:36+09:00",
+      "preciseLocators": [
+        "§1.1 Purpose",
+        "§1.2 History and Evolution",
+        "§7 Routing HTTP Messages"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.rfc9110.validation",
+      "authoredAt": "2022-06-01"
+    },
+    {
+      "sourceId": "source:rfc7567",
+      "sourceType": "publication",
+      "canonicalLocator": "https://www.rfc-editor.org/rfc/rfc7567.html",
+      "publisherOrOwner": "IETF",
+      "retrievedAt": "2026-08-21T00:02:36+09:00",
+      "preciseLocators": [
+        "Abstract",
+        "§1.2 Active Queue Management to Manage Latency",
+        "§2 The Need for AQM"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.rfc7567.validation",
+      "authoredAt": "2015-07-01"
+    },
+    {
+      "sourceId": "source:doe-datacenter-thermal",
+      "sourceType": "publication",
+      "canonicalLocator": "http://www1.eere.energy.gov/femp/pdfs/fft_datacenter_learner.pdf",
+      "publisherOrOwner": "U.S. Department of Energy Federal Energy Management Program",
+      "retrievedAt": "2026-08-21T01:05:01+09:00",
+      "preciseLocators": [
+        "Glossary: Aisle",
+        "Glossary: Cold Aisle",
+        "Glossary: Close-Coupled Cooling"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.doe-datacenter-thermal.validation"
+    },
+    {
+      "sourceId": "source:amd-mi300",
+      "sourceType": "web",
+      "canonicalLocator": "https://rocm.docs.amd.com/en/latest/reference/gpu-arch/mi300.html",
+      "publisherOrOwner": "AMD",
+      "retrievedAt": "2026-08-21T00:02:36+09:00",
+      "preciseLocators": [
+        "AMD Instinct MI300 Series microarchitecture",
+        "MI300 architecture diagram",
+        "Node-level architecture"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.amd-mi300.validation"
+    },
+    {
+      "sourceId": "source:nvidia-fabric-manager",
+      "sourceType": "web",
+      "canonicalLocator": "https://docs.nvidia.com/datacenter/tesla/fabric-manager-user-guide/index.html",
+      "publisherOrOwner": "NVIDIA",
+      "retrievedAt": "2026-08-21T02:20:00+09:00",
+      "preciseLocators": [
+        "Overview",
+        "NVSwitch-Based Systems",
+        "The NVIDIA HGX H100 GPU Baseboard"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.nvidia-fabric-manager.validation"
+    },
+    {
+      "sourceId": "source:nvidia-nccl-collectives",
+      "sourceType": "web",
+      "canonicalLocator": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html",
+      "publisherOrOwner": "NVIDIA",
+      "retrievedAt": "2026-08-21T02:20:00+09:00",
+      "preciseLocators": [
+        "Collective Operations",
+        "AllReduce"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.nvidia-nccl-collectives.validation"
+    },
+    {
+      "sourceId": "source:nvidia-cuda-programming",
+      "sourceType": "web",
+      "canonicalLocator": "https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html",
+      "publisherOrOwner": "NVIDIA",
+      "retrievedAt": "2026-08-21T02:20:00+09:00",
+      "preciseLocators": [
+        "Hardware Multithreading",
+        "SIMT Architecture"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.nvidia-cuda-programming.validation"
+    },
+    {
+      "sourceId": "source:nvidia-cuda-tiled-matmul",
+      "sourceType": "web",
+      "canonicalLocator": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#shared-memory-in-matrix-multiplication-c-ab",
+      "publisherOrOwner": "NVIDIA",
+      "retrievedAt": "2026-09-08T00:00:00+09:00",
+      "preciseLocators": [
+        "Shared Memory in Matrix Multiplication (C=AB)",
+        "Improvement by reading additional data into shared memory"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.nvidia-cuda-tiled-matmul.validation"
+    },
+    {
+      "sourceId": "source:nvidia-cuda-samples-vectoradd",
+      "sourceType": "repository",
+      "canonicalLocator": "https://github.com/NVIDIA/cuda-samples/blob/master/cpp/0_Introduction/vectorAdd/vectorAdd.cu",
+      "publisherOrOwner": "NVIDIA",
+      "retrievedAt": "2026-08-21T12:30:00+09:00",
+      "preciseLocators": [
+        "vectorAdd kernel definition",
+        "global thread index",
+        "vectorAdd launch"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.nvidia-cuda-samples-vectoradd.validation"
+    },
+    {
+      "sourceId": "source:nvidia-ptx",
+      "sourceType": "web",
+      "canonicalLocator": "https://docs.nvidia.com/cuda/parallel-thread-execution/index.html",
+      "publisherOrOwner": "NVIDIA",
+      "retrievedAt": "2026-08-21T02:20:00+09:00",
+      "preciseLocators": [
+        "Introduction",
+        "Goals of PTX",
+        "PTX Machine Model"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.nvidia-ptx.validation"
+    },
+    {
+      "sourceId": "source:vit",
+      "sourceType": "publication",
+      "canonicalLocator": "https://arxiv.org/abs/2010.11929",
+      "publisherOrOwner": "Dosovitskiy et al.",
+      "retrievedAt": "2026-08-21T00:02:36+09:00",
+      "preciseLocators": [
+        "Abstract",
+        "§1 Introduction",
+        "§3.1 Vision Transformer"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.vit.validation",
+      "authoredAt": "2021-06-03"
+    },
+    {
+      "sourceId": "source:attention",
+      "sourceType": "publication",
+      "canonicalLocator": "https://arxiv.org/abs/1706.03762",
+      "publisherOrOwner": "Vaswani et al.",
+      "retrievedAt": "2026-08-21T00:02:36+09:00",
+      "preciseLocators": [
+        "§3.2 Attention",
+        "§3.2.1 Scaled Dot-Product Attention"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.attention.validation",
+      "authoredAt": "2023-08-02"
+    },
+    {
+      "sourceId": "source:combined-2d-3d",
+      "sourceType": "publication",
+      "canonicalLocator": "https://arxiv.org/abs/2401.05438",
+      "publisherOrOwner": "Hong et al.",
+      "retrievedAt": "2026-08-21T00:02:36+09:00",
+      "preciseLocators": [
+        "Abstract",
+        "§1.1 2D and 3D Visual Representations",
+        "Design guidelines"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.combined-2d-3d.validation",
+      "authoredAt": "2024-01-12"
+    },
+    {
+      "sourceId": "source:nist-ai-rmf",
+      "sourceType": "publication",
+      "canonicalLocator": "https://doi.org/10.6028/NIST.AI.100-1",
+      "publisherOrOwner": "National Institute of Standards and Technology",
+      "retrievedAt": "2026-08-21T00:02:36+09:00",
+      "preciseLocators": [
+        "§5.1 GOVERN",
+        "GOVERN 3.2",
+        "Appendix C: Human-AI Interaction"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.nist-ai-rmf.validation",
+      "authoredAt": "2023-01-01"
+    },
+    {
+      "sourceId": "source:wcag22",
+      "sourceType": "publication",
+      "canonicalLocator": "https://www.w3.org/TR/WCAG22/",
+      "publisherOrOwner": "W3C",
+      "retrievedAt": "2026-08-21T00:02:36+09:00",
+      "preciseLocators": [
+        "§1.3 Adaptable",
+        "§1.4.10 Reflow",
+        "§2.1 Keyboard Accessible",
+        "§2.4 Navigable"
+      ],
+      "availabilityState": "available",
+      "verificationOwner": "approval:source.wcag22.validation",
+      "authoredAt": "2024-12-12"
+    }
+  ],
+  "approvals": [
+    {
+      "approvalId": "approval:source.scenario-v2.validation",
+      "subjectId": "source:scenario-v2",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.html-forms.validation",
+      "subjectId": "source:html-forms",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.rfc9110.validation",
+      "subjectId": "source:rfc9110",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.rfc7567.validation",
+      "subjectId": "source:rfc7567",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.doe-datacenter-thermal.validation",
+      "subjectId": "source:doe-datacenter-thermal",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.amd-mi300.validation",
+      "subjectId": "source:amd-mi300",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.nvidia-fabric-manager.validation",
+      "subjectId": "source:nvidia-fabric-manager",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.nvidia-nccl-collectives.validation",
+      "subjectId": "source:nvidia-nccl-collectives",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.nvidia-cuda-programming.validation",
+      "subjectId": "source:nvidia-cuda-programming",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.nvidia-cuda-tiled-matmul.validation",
+      "subjectId": "source:nvidia-cuda-tiled-matmul",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.nvidia-cuda-samples-vectoradd.validation",
+      "subjectId": "source:nvidia-cuda-samples-vectoradd",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.nvidia-ptx.validation",
+      "subjectId": "source:nvidia-ptx",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.vit.validation",
+      "subjectId": "source:vit",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.attention.validation",
+      "subjectId": "source:attention",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.combined-2d-3d.validation",
+      "subjectId": "source:combined-2d-3d",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.nist-ai-rmf.validation",
+      "subjectId": "source:nist-ai-rmf",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:source.wcag22.validation",
+      "subjectId": "source:wcag22",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "source",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.intent.technical.claim",
+      "subjectId": "claim:intent.technical",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.intent.label.copy",
+      "subjectId": "copy:intent.label",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.intent.nonclaim.copy",
+      "subjectId": "copy:intent.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.intent.technical.validation",
+      "subjectId": "evidence:intent.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.intent.support.relation",
+      "subjectId": "relation:intent.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.intent.mobile.presentation",
+      "subjectId": "equivalent:intent.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.intent.reduced_motion.presentation",
+      "subjectId": "equivalent:intent.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.intent.state_budget",
+      "subjectId": "state:intent",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:beat.intent.storyboard",
+      "subjectId": "beat:intent",
+      "approvalType": "storyboard",
+      "approver": "Jihoon — first-draft creative acceptance",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_beat",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.transport.technical.claim",
+      "subjectId": "claim:transport.technical",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.transport.label.copy",
+      "subjectId": "copy:transport.label",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.transport.nonclaim.copy",
+      "subjectId": "copy:transport.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.transport.technical.validation",
+      "subjectId": "evidence:transport.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.transport.support.relation",
+      "subjectId": "relation:transport.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.transport.mobile.presentation",
+      "subjectId": "equivalent:transport.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.transport.reduced_motion.presentation",
+      "subjectId": "equivalent:transport.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.transport.state_budget",
+      "subjectId": "state:transport",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:beat.transport.storyboard",
+      "subjectId": "beat:transport",
+      "approvalType": "storyboard",
+      "approver": "Jihoon — first-draft creative acceptance",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_beat",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.machine.technical.claim",
+      "subjectId": "claim:machine.technical",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.machine.label.copy",
+      "subjectId": "copy:machine.label",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.machine.nonclaim.copy",
+      "subjectId": "copy:machine.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.machine.technical.validation",
+      "subjectId": "evidence:machine.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.machine.support.relation",
+      "subjectId": "relation:machine.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.machine.mobile.presentation",
+      "subjectId": "equivalent:machine.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.machine.reduced_motion.presentation",
+      "subjectId": "equivalent:machine.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.machine.state_budget",
+      "subjectId": "state:machine",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:beat.machine.storyboard",
+      "subjectId": "beat:machine",
+      "approvalType": "storyboard",
+      "approver": "Jihoon — first-draft creative acceptance",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_beat",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.representation.technical.claim",
+      "subjectId": "claim:representation.technical",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.representation.label.copy",
+      "subjectId": "copy:representation.label",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.representation.nonclaim.copy",
+      "subjectId": "copy:representation.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.representation.technical.validation",
+      "subjectId": "evidence:representation.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.representation.support.relation",
+      "subjectId": "relation:representation.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.representation.mobile.presentation",
+      "subjectId": "equivalent:representation.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.representation.reduced_motion.presentation",
+      "subjectId": "equivalent:representation.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.representation.state_budget",
+      "subjectId": "state:representation",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:beat.representation.storyboard",
+      "subjectId": "beat:representation",
+      "approvalType": "storyboard",
+      "approver": "Jihoon — first-draft creative acceptance",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_beat",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.attention.technical.claim",
+      "subjectId": "claim:attention.technical",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.attention.label.copy",
+      "subjectId": "copy:attention.label",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.attention.nonclaim.copy",
+      "subjectId": "copy:attention.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.attention.technical.validation",
+      "subjectId": "evidence:attention.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.attention.support.relation",
+      "subjectId": "relation:attention.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.attention.mobile.presentation",
+      "subjectId": "equivalent:attention.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.attention.reduced_motion.presentation",
+      "subjectId": "equivalent:attention.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.attention.state_budget",
+      "subjectId": "state:attention",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:beat.attention.storyboard",
+      "subjectId": "beat:attention",
+      "approvalType": "storyboard",
+      "approver": "Jihoon — first-draft creative acceptance",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_beat",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.action.technical.claim",
+      "subjectId": "claim:action.technical",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.action.label.copy",
+      "subjectId": "copy:action.label",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.action.nonclaim.copy",
+      "subjectId": "copy:action.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.action.technical.validation",
+      "subjectId": "evidence:action.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.action.support.relation",
+      "subjectId": "relation:action.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.action.mobile.presentation",
+      "subjectId": "equivalent:action.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.action.reduced_motion.presentation",
+      "subjectId": "equivalent:action.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.action.state_budget",
+      "subjectId": "state:action",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:beat.action.storyboard",
+      "subjectId": "beat:action",
+      "approvalType": "storyboard",
+      "approver": "Jihoon — first-draft creative acceptance",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_beat",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.collective.technical.claim",
+      "subjectId": "claim:collective.technical",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.collective.label.copy",
+      "subjectId": "copy:collective.label",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.collective.nonclaim.copy",
+      "subjectId": "copy:collective.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.collective.technical.validation",
+      "subjectId": "evidence:collective.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.collective.support.relation",
+      "subjectId": "relation:collective.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.collective.mobile.presentation",
+      "subjectId": "equivalent:collective.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.collective.reduced_motion.presentation",
+      "subjectId": "equivalent:collective.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.collective.state_budget",
+      "subjectId": "state:collective",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:beat.collective.storyboard",
+      "subjectId": "beat:collective",
+      "approvalType": "storyboard",
+      "approver": "Jihoon — first-draft creative acceptance",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_beat",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.intent-transport.continuity.claim",
+      "subjectId": "claim:intent-transport.continuity",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.intent-transport.nonclaim.copy",
+      "subjectId": "copy:intent-transport.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.intent-transport.technical.validation",
+      "subjectId": "evidence:intent-transport.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.intent-transport.support.relation",
+      "subjectId": "relation:intent-transport.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.intent-transport.out.transition",
+      "subjectId": "port:intent-transport.out",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.intent-transport.in.transition",
+      "subjectId": "port:intent-transport.in",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:compatibility.intent-transport.transition",
+      "subjectId": "compatibility:intent-transport",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "compatibility",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.intent-transport.mobile.presentation",
+      "subjectId": "equivalent:intent-transport.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.intent-transport.reduced_motion.presentation",
+      "subjectId": "equivalent:intent-transport.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:transition.intent-transport.transition",
+      "subjectId": "transition:intent-transport",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "transition_behavior",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.intent-transport.state_budget",
+      "subjectId": "state:intent-transport",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:handoff.intent-transport.transition",
+      "subjectId": "handoff:intent-transport",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_transition",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.transport-machine.continuity.claim",
+      "subjectId": "claim:transport-machine.continuity",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.transport-machine.nonclaim.copy",
+      "subjectId": "copy:transport-machine.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.transport-machine.technical.validation",
+      "subjectId": "evidence:transport-machine.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.transport-machine.support.relation",
+      "subjectId": "relation:transport-machine.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.transport-machine.out.transition",
+      "subjectId": "port:transport-machine.out",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.transport-machine.in.transition",
+      "subjectId": "port:transport-machine.in",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:compatibility.transport-machine.transition",
+      "subjectId": "compatibility:transport-machine",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "compatibility",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.transport-machine.mobile.presentation",
+      "subjectId": "equivalent:transport-machine.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.transport-machine.reduced_motion.presentation",
+      "subjectId": "equivalent:transport-machine.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:transition.transport-machine.transition",
+      "subjectId": "transition:transport-machine",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "transition_behavior",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.transport-machine.state_budget",
+      "subjectId": "state:transport-machine",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:handoff.transport-machine.transition",
+      "subjectId": "handoff:transport-machine",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_transition",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.machine-representation.continuity.claim",
+      "subjectId": "claim:machine-representation.continuity",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.machine-representation.nonclaim.copy",
+      "subjectId": "copy:machine-representation.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.machine-representation.technical.validation",
+      "subjectId": "evidence:machine-representation.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.machine-representation.support.relation",
+      "subjectId": "relation:machine-representation.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.machine-representation.out.transition",
+      "subjectId": "port:machine-representation.out",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.machine-representation.in.transition",
+      "subjectId": "port:machine-representation.in",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:compatibility.machine-representation.transition",
+      "subjectId": "compatibility:machine-representation",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "compatibility",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.machine-representation.mobile.presentation",
+      "subjectId": "equivalent:machine-representation.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.machine-representation.reduced_motion.presentation",
+      "subjectId": "equivalent:machine-representation.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:transition.machine-representation.transition",
+      "subjectId": "transition:machine-representation",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "transition_behavior",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.machine-representation.state_budget",
+      "subjectId": "state:machine-representation",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:representation.machine-representation.visual_encoding",
+      "subjectId": "representation:machine-representation",
+      "approvalType": "visual_encoding",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "representation_link",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:handoff.machine-representation.transition",
+      "subjectId": "handoff:machine-representation",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_transition",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.representation-attention.continuity.claim",
+      "subjectId": "claim:representation-attention.continuity",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.representation-attention.nonclaim.copy",
+      "subjectId": "copy:representation-attention.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.representation-attention.technical.validation",
+      "subjectId": "evidence:representation-attention.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.representation-attention.support.relation",
+      "subjectId": "relation:representation-attention.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.representation-attention.out.transition",
+      "subjectId": "port:representation-attention.out",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.representation-attention.in.transition",
+      "subjectId": "port:representation-attention.in",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:compatibility.representation-attention.transition",
+      "subjectId": "compatibility:representation-attention",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "compatibility",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.representation-attention.mobile.presentation",
+      "subjectId": "equivalent:representation-attention.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.representation-attention.reduced_motion.presentation",
+      "subjectId": "equivalent:representation-attention.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:transition.representation-attention.transition",
+      "subjectId": "transition:representation-attention",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "transition_behavior",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.representation-attention.state_budget",
+      "subjectId": "state:representation-attention",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:representation.representation-attention.visual_encoding",
+      "subjectId": "representation:representation-attention",
+      "approvalType": "visual_encoding",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "representation_link",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:handoff.representation-attention.transition",
+      "subjectId": "handoff:representation-attention",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_transition",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.attention-action.continuity.claim",
+      "subjectId": "claim:attention-action.continuity",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.attention-action.nonclaim.copy",
+      "subjectId": "copy:attention-action.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.attention-action.technical.validation",
+      "subjectId": "evidence:attention-action.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.attention-action.support.relation",
+      "subjectId": "relation:attention-action.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.attention-action.out.transition",
+      "subjectId": "port:attention-action.out",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.attention-action.in.transition",
+      "subjectId": "port:attention-action.in",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:compatibility.attention-action.transition",
+      "subjectId": "compatibility:attention-action",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "compatibility",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.attention-action.mobile.presentation",
+      "subjectId": "equivalent:attention-action.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.attention-action.reduced_motion.presentation",
+      "subjectId": "equivalent:attention-action.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:transition.attention-action.transition",
+      "subjectId": "transition:attention-action",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "transition_behavior",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.attention-action.state_budget",
+      "subjectId": "state:attention-action",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:handoff.attention-action.transition",
+      "subjectId": "handoff:attention-action",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_transition",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:claim.action-collective.continuity.claim",
+      "subjectId": "claim:action-collective.continuity",
+      "approvalType": "claim",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "claim",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:copy.action-collective.nonclaim.copy",
+      "subjectId": "copy:action-collective.nonclaim",
+      "approvalType": "copy",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "copy",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:evidence.action-collective.technical.validation",
+      "subjectId": "evidence:action-collective.technical",
+      "approvalType": "validation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "evidence",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:relation.action-collective.support.relation",
+      "subjectId": "relation:action-collective.support",
+      "approvalType": "relation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "relation",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.action-collective.out.transition",
+      "subjectId": "port:action-collective.out",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.action-collective.in.transition",
+      "subjectId": "port:action-collective.in",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:compatibility.action-collective.transition",
+      "subjectId": "compatibility:action-collective",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "compatibility",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.action-collective.mobile.presentation",
+      "subjectId": "equivalent:action-collective.mobile",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:equivalent.action-collective.reduced_motion.presentation",
+      "subjectId": "equivalent:action-collective.reduced_motion",
+      "approvalType": "presentation",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "presentation_equivalent",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:transition.action-collective.transition",
+      "subjectId": "transition:action-collective",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "transition_behavior",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:state.action-collective.state_budget",
+      "subjectId": "state:action-collective",
+      "approvalType": "state_budget",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "state_budget",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:handoff.action-collective.transition",
+      "subjectId": "handoff:action-collective",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_transition",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.journey.entry.transition",
+      "subjectId": "port:journey.entry",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:port.journey.exit.transition",
+      "subjectId": "port:journey.exit",
+      "approvalType": "transition",
+      "approver": "Hermes technical source review",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "port",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    },
+    {
+      "approvalId": "approval:path.authored-mainline-v1.path",
+      "subjectId": "path:authored-mainline-v1",
+      "approvalType": "path",
+      "approver": "Jihoon — first-draft creative acceptance",
+      "state": "approved",
+      "approvedAt": "2026-08-21T00:02:36+09:00",
+      "subjectType": "mainline_path",
+      "notes": "Approved for the card-free grayscale prototype; not a production release approval."
+    }
+  ],
+  "domainTags": [],
+  "members": [],
+  "projects": [],
+  "evidence": [
+    {
+      "evidenceId": "evidence:intent.technical",
+      "ownerRecordId": "beat:intent",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:html-forms",
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:intent.technical"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.intent.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:transport.technical",
+      "ownerRecordId": "beat:transport",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:rfc9110",
+        "source:rfc7567",
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:transport.technical"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.transport.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:machine.technical",
+      "ownerRecordId": "beat:machine",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:doe-datacenter-thermal",
+        "source:nvidia-fabric-manager",
+        "source:nvidia-nccl-collectives",
+        "source:nvidia-cuda-programming",
+        "source:nvidia-cuda-tiled-matmul",
+        "source:nvidia-ptx",
+        "source:amd-mi300",
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:machine.technical"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.machine.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:representation.technical",
+      "ownerRecordId": "beat:representation",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:vit",
+        "source:combined-2d-3d",
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:representation.technical"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.representation.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:attention.technical",
+      "ownerRecordId": "beat:attention",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:attention",
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:attention.technical"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.attention.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:action.technical",
+      "ownerRecordId": "beat:action",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:nist-ai-rmf",
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:action.technical"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.action.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:collective.technical",
+      "ownerRecordId": "beat:collective",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:wcag22",
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:collective.technical"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.collective.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:intent-transport.technical",
+      "ownerRecordId": "handoff:intent-transport",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:intent-transport.continuity"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.intent-transport.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:transport-machine.technical",
+      "ownerRecordId": "handoff:transport-machine",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:transport-machine.continuity"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.transport-machine.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:machine-representation.technical",
+      "ownerRecordId": "handoff:machine-representation",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:machine-representation.continuity"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.machine-representation.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:representation-attention.technical",
+      "ownerRecordId": "handoff:representation-attention",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:representation-attention.continuity"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.representation-attention.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:attention-action.technical",
+      "ownerRecordId": "handoff:attention-action",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:attention-action.continuity"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.attention-action.technical.validation"
+      ],
+      "validityState": "valid"
+    },
+    {
+      "evidenceId": "evidence:action-collective.technical",
+      "ownerRecordId": "handoff:action-collective",
+      "evidenceType": "document",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "claimRecordIds": [
+        "claim:action-collective.continuity"
+      ],
+      "approvalRecordIds": [
+        "approval:evidence.action-collective.technical.validation"
+      ],
+      "validityState": "valid"
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "claim:intent.technical",
+      "entityId": "beat:intent",
+      "claimType": "editorial",
+      "claimText": "Web form controls accept user input that can be sent to a server for further processing.",
+      "sourceRecordIds": [
+        "source:html-forms",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "WHATWG HTML §4.10.1; SCENARIO.md Beat 1",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.intent.technical.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:transport.technical",
+      "entityId": "beat:transport",
+      "claimType": "relation",
+      "claimText": "HTTP uses request/response messages and can route them through intermediaries; network devices may manage queues to control congestion and latency.",
+      "sourceRecordIds": [
+        "source:rfc9110",
+        "source:rfc7567",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "RFC 9110 §§1.1, 7; RFC 7567 §§1.2, 2; SCENARIO.md Beat 2",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.transport.technical.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:machine.technical",
+      "entityId": "beat:machine",
+      "claimType": "relation",
+      "claimText": "Rack rows can define aisles for airflow management; an HGX H100 baseboard contains eight H100 GPUs and four NVSwitches; NCCL AllReduce returns the reduced result to every rank; CUDA shared-memory tiling allows a thread block to reuse matrix data, with synchronization coordinating shared-memory reads and writes; a separate MI300 package reference documents compute, I/O, and HBM relationships.",
+      "sourceRecordIds": [
+        "source:doe-datacenter-thermal",
+        "source:nvidia-fabric-manager",
+        "source:nvidia-nccl-collectives",
+        "source:nvidia-cuda-programming",
+        "source:nvidia-cuda-tiled-matmul",
+        "source:nvidia-ptx",
+        "source:amd-mi300",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "DOE FEMP glossary; NVIDIA Fabric Manager Overview, NVSwitch-Based Systems, and HGX H100 baseboard; NCCL Collective Operations / AllReduce; CUDA Best Practices Guide Shared Memory in Matrix Multiplication (C=AB); CUDA Programming Guide Hardware Multithreading; PTX ISA Introduction and Goals; AMD MI300 architecture; SCENARIO.md Beat 3",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.machine.technical.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:representation.technical",
+      "entityId": "beat:representation",
+      "claimType": "relation",
+      "claimText": "One established representation maps an image to a sequence of linear embeddings of image patches before Transformer processing.",
+      "sourceRecordIds": [
+        "source:vit",
+        "source:combined-2d-3d",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "ViT §1 and §3.1; Hong et al. abstract and §1.1; SCENARIO.md Beat 4",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.representation.technical.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:attention.technical",
+      "entityId": "beat:attention",
+      "claimType": "relation",
+      "claimText": "Scaled dot-product attention computes query-key compatibility, applies softmax weights, and returns a weighted sum of values.",
+      "sourceRecordIds": [
+        "source:attention",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Attention Is All You Need §3.2.1; SCENARIO.md Beat 5",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.attention.technical.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:action.technical",
+      "entityId": "beat:action",
+      "claimType": "relation",
+      "claimText": "Responsible AI governance distinguishes roles and responsibilities for human-AI configurations and oversight of deployed systems.",
+      "sourceRecordIds": [
+        "source:nist-ai-rmf",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "NIST AI RMF GOVERN 3.2 and Appendix C; SCENARIO.md Beat 6",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.action.technical.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:collective.technical",
+      "entityId": "beat:collective",
+      "claimType": "editorial",
+      "claimText": "The final interface must remain keyboard operable, navigable, and reflowable rather than making the cinematic layer the only access path.",
+      "sourceRecordIds": [
+        "source:wcag22",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "WCAG 2.2 §§1.4.10, 2.1, 2.4; SCENARIO.md Beat 7",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.collective.technical.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:intent-transport.continuity",
+      "entityId": "handoff:intent-transport",
+      "claimType": "editorial",
+      "claimText": "The committed caret edge extends into an admission line without claiming that every intent becomes a request.",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "SCENARIO.md Handoff 1",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.intent-transport.continuity.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:transport-machine.continuity",
+      "entityId": "handoff:transport-machine",
+      "claimType": "editorial",
+      "claimText": "The selected route seam becomes a physical section edge to connect abstract routing with spatial infrastructure.",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "SCENARIO.md Handoff 2",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.transport-machine.continuity.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:machine-representation.continuity",
+      "entityId": "handoff:machine-representation",
+      "claimType": "editorial",
+      "claimText": "A selected machine plane flattens into a representation plane while preserving one edge encoding.",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "SCENARIO.md Handoff 3",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.machine-representation.continuity.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:representation-attention.continuity",
+      "entityId": "handoff:representation-attention",
+      "claimType": "editorial",
+      "claimText": "Ordered representation units persist as the row on which query-key-value relationships are shown.",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "SCENARIO.md Handoff 4",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.representation-attention.continuity.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:attention-action.continuity",
+      "entityId": "handoff:attention-action",
+      "claimType": "editorial",
+      "claimText": "The selected output relation resolves into an interface divider and an explicit responsibility boundary.",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "SCENARIO.md Handoff 5",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.attention-action.continuity.claim"
+      ],
+      "invalidationState": "active"
+    },
+    {
+      "claimId": "claim:action-collective.continuity",
+      "entityId": "handoff:action-collective",
+      "claimType": "editorial",
+      "claimText": "The responsibility divider continues as the rail for direct, ordinary access to verified club records.",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "SCENARIO.md Handoff 6",
+      "verifiedAt": "2026-08-21T00:02:36+09:00",
+      "verifier": "Hermes",
+      "verificationState": "verified",
+      "approvalRecordIds": [
+        "approval:claim.action-collective.continuity.claim"
+      ],
+      "invalidationState": "active"
+    }
+  ],
+  "copyBlocks": [
+    {
+      "copyId": "copy:intent.label",
+      "category": "editorial_frame",
+      "text": "Intent",
+      "claimRecordIds": [
+        "claim:intent.technical"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.intent.label.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:intent.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "The question is an example. Applications can send input in other ways, and many interface actions send nothing at all.",
+      "claimRecordIds": [
+        "claim:intent.technical"
+      ],
+      "sourceRecordIds": [
+        "source:html-forms",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.intent.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:transport.label",
+      "category": "editorial_frame",
+      "text": "Transport",
+      "claimRecordIds": [
+        "claim:transport.technical"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.transport.label.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:transport.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "The chart shows one simple path. Real deployments differ in how many intermediaries they use and how they schedule queued requests.",
+      "claimRecordIds": [
+        "claim:transport.technical"
+      ],
+      "sourceRecordIds": [
+        "source:rfc9110",
+        "source:rfc7567",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.transport.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:machine.label",
+      "category": "editorial_frame",
+      "text": "Machine",
+      "claimRecordIds": [
+        "claim:machine.technical"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.machine.label.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:machine.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "Each part is drawn from its own sources, so together they do not describe one real system. The racks, board, package and datapath are simplified: sizes, counts and wiring are approximate. The rack lights and link flashes are decoration, not measured activity, and the ring shows the GPUs that take part in AllReduce, not how NCCL schedules the transfers. The datapath is a teaching drawing, not the circuit of any GPU. The kernel is a teaching example: it is not a tuned library routine, and its speed is not measured here.",
+      "claimRecordIds": [
+        "claim:machine.technical"
+      ],
+      "sourceRecordIds": [
+        "source:doe-datacenter-thermal",
+        "source:nvidia-fabric-manager",
+        "source:nvidia-nccl-collectives",
+        "source:nvidia-cuda-programming",
+        "source:nvidia-cuda-tiled-matmul",
+        "source:nvidia-ptx",
+        "source:amd-mi300",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.machine.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:representation.label",
+      "category": "editorial_frame",
+      "text": "Encoding",
+      "claimRecordIds": [
+        "claim:representation.technical"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.representation.label.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:representation.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "Image patches are the sourced example. The text pieces, audio windows and vector shades are drawn for explanation; real tokenizers, encoders and vector sizes vary from model to model.",
+      "claimRecordIds": [
+        "claim:representation.technical"
+      ],
+      "sourceRecordIds": [
+        "source:vit",
+        "source:combined-2d-3d",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.representation.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:attention.label",
+      "category": "editorial_frame",
+      "text": "Attention",
+      "claimRecordIds": [
+        "claim:attention.technical"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.attention.label.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:attention.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "The drawing shows which positions can be used, not how strongly. Real attention computes a separate weight for every pair and runs many heads and layers.",
+      "claimRecordIds": [
+        "claim:attention.technical"
+      ],
+      "sourceRecordIds": [
+        "source:attention",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.attention.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:action.label",
+      "category": "editorial_frame",
+      "text": "Action",
+      "claimRecordIds": [
+        "claim:action.technical"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.action.label.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:action.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "A model's output does not act on its own. Who reviews it, and what they may approve, depends on the system and the organisation running it.",
+      "claimRecordIds": [
+        "claim:action.technical"
+      ],
+      "sourceRecordIds": [
+        "source:nist-ai-rmf",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.action.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:collective.label",
+      "category": "editorial_frame",
+      "text": "Collective",
+      "claimRecordIds": [
+        "claim:collective.technical"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.collective.label.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:collective.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "No members, affiliations, projects or publications are listed yet, and none are implied.",
+      "claimRecordIds": [
+        "claim:collective.technical"
+      ],
+      "sourceRecordIds": [
+        "source:wcag22",
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.collective.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:intent-transport.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "The handoff is an editorial continuity device, not a literal conversion of a caret into a network path.",
+      "claimRecordIds": [
+        "claim:intent-transport.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.intent-transport.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:transport-machine.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "The handoff does not claim that a depicted route uniquely determines a particular accelerator package.",
+      "claimRecordIds": [
+        "claim:transport-machine.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.transport-machine.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:machine-representation.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "Flattening preserves visual orientation, not physical scale, topology, or causal equivalence.",
+      "claimRecordIds": [
+        "claim:machine-representation.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.machine-representation.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:representation-attention.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "Persistence of units does not claim that every representation uses this attention operation.",
+      "claimRecordIds": [
+        "claim:representation-attention.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.representation-attention.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:attention-action.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "A weighted output is not itself an authorized real-world action.",
+      "claimRecordIds": [
+        "claim:attention-action.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.attention-action.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    },
+    {
+      "copyId": "copy:action-collective.nonclaim",
+      "category": "explicit_nonclaim",
+      "text": "The editorial sequence does not establish expertise, affiliation, or collaboration for any person.",
+      "claimRecordIds": [
+        "claim:action-collective.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "preciseLocator": "Prototype editorial copy derived from the accepted storyboard and cited source records.",
+      "approvalRecordIds": [
+        "approval:copy.action-collective.nonclaim.copy"
+      ],
+      "editorialOwner": "Hermes",
+      "visibleAttributionRule": "Source details remain available through the Sources panel; non-claims remain directly readable."
+    }
+  ],
+  "rights": [],
+  "consents": [],
+  "media": [],
+  "mediaVariants": [],
+  "mediaAlternatives": [],
+  "publications": [],
+  "relations": [
+    {
+      "relationId": "relation:intent.support",
+      "endpointIds": [
+        "beat:intent",
+        "source:html-forms"
+      ],
+      "relationKind": "citation",
+      "evidenceIds": [
+        "evidence:intent.technical"
+      ],
+      "claimRecordIds": [
+        "claim:intent.technical"
+      ],
+      "sourceRecordIds": [
+        "source:html-forms",
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.intent.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:transport.support",
+      "endpointIds": [
+        "beat:transport",
+        "source:rfc9110"
+      ],
+      "relationKind": "citation",
+      "evidenceIds": [
+        "evidence:transport.technical"
+      ],
+      "claimRecordIds": [
+        "claim:transport.technical"
+      ],
+      "sourceRecordIds": [
+        "source:rfc9110",
+        "source:rfc7567",
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.transport.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:machine.support",
+      "endpointIds": [
+        "beat:machine",
+        "source:doe-datacenter-thermal"
+      ],
+      "relationKind": "citation",
+      "evidenceIds": [
+        "evidence:machine.technical"
+      ],
+      "claimRecordIds": [
+        "claim:machine.technical"
+      ],
+      "sourceRecordIds": [
+        "source:doe-datacenter-thermal",
+        "source:nvidia-fabric-manager",
+        "source:nvidia-nccl-collectives",
+        "source:nvidia-cuda-programming",
+        "source:nvidia-cuda-tiled-matmul",
+        "source:nvidia-ptx",
+        "source:amd-mi300",
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.machine.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:representation.support",
+      "endpointIds": [
+        "beat:representation",
+        "source:vit"
+      ],
+      "relationKind": "citation",
+      "evidenceIds": [
+        "evidence:representation.technical"
+      ],
+      "claimRecordIds": [
+        "claim:representation.technical"
+      ],
+      "sourceRecordIds": [
+        "source:vit",
+        "source:combined-2d-3d",
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.representation.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:attention.support",
+      "endpointIds": [
+        "beat:attention",
+        "source:attention"
+      ],
+      "relationKind": "citation",
+      "evidenceIds": [
+        "evidence:attention.technical"
+      ],
+      "claimRecordIds": [
+        "claim:attention.technical"
+      ],
+      "sourceRecordIds": [
+        "source:attention",
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.attention.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:action.support",
+      "endpointIds": [
+        "beat:action",
+        "source:nist-ai-rmf"
+      ],
+      "relationKind": "citation",
+      "evidenceIds": [
+        "evidence:action.technical"
+      ],
+      "claimRecordIds": [
+        "claim:action.technical"
+      ],
+      "sourceRecordIds": [
+        "source:nist-ai-rmf",
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.action.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:collective.support",
+      "endpointIds": [
+        "beat:collective",
+        "source:wcag22"
+      ],
+      "relationKind": "citation",
+      "evidenceIds": [
+        "evidence:collective.technical"
+      ],
+      "claimRecordIds": [
+        "claim:collective.technical"
+      ],
+      "sourceRecordIds": [
+        "source:wcag22",
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.collective.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:intent-transport.support",
+      "endpointIds": [
+        "beat:intent",
+        "beat:transport"
+      ],
+      "relationKind": "continuation",
+      "evidenceIds": [
+        "evidence:intent-transport.technical"
+      ],
+      "claimRecordIds": [
+        "claim:intent-transport.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.intent-transport.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:transport-machine.support",
+      "endpointIds": [
+        "beat:transport",
+        "beat:machine"
+      ],
+      "relationKind": "continuation",
+      "evidenceIds": [
+        "evidence:transport-machine.technical"
+      ],
+      "claimRecordIds": [
+        "claim:transport-machine.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.transport-machine.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:machine-representation.support",
+      "endpointIds": [
+        "beat:machine",
+        "beat:representation"
+      ],
+      "relationKind": "continuation",
+      "evidenceIds": [
+        "evidence:machine-representation.technical"
+      ],
+      "claimRecordIds": [
+        "claim:machine-representation.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.machine-representation.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:representation-attention.support",
+      "endpointIds": [
+        "beat:representation",
+        "beat:attention"
+      ],
+      "relationKind": "continuation",
+      "evidenceIds": [
+        "evidence:representation-attention.technical"
+      ],
+      "claimRecordIds": [
+        "claim:representation-attention.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.representation-attention.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:attention-action.support",
+      "endpointIds": [
+        "beat:attention",
+        "beat:action"
+      ],
+      "relationKind": "continuation",
+      "evidenceIds": [
+        "evidence:attention-action.technical"
+      ],
+      "claimRecordIds": [
+        "claim:attention-action.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.attention-action.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    },
+    {
+      "relationId": "relation:action-collective.support",
+      "endpointIds": [
+        "beat:action",
+        "beat:collective"
+      ],
+      "relationKind": "continuation",
+      "evidenceIds": [
+        "evidence:action-collective.technical"
+      ],
+      "claimRecordIds": [
+        "claim:action-collective.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:relation.action-collective.support.relation"
+      ],
+      "validityState": "valid",
+      "displayCopyId": null
+    }
+  ],
+  "presentationEquivalents": [
+    {
+      "equivalentId": "equivalent:intent.mobile",
+      "ownerId": "beat:intent",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "beat:intent",
+        "claim:intent.technical",
+        "copy:intent.nonclaim"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.intent.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:intent.reduced_motion",
+      "ownerId": "beat:intent",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "beat:intent",
+        "claim:intent.technical",
+        "copy:intent.nonclaim"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.intent.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:transport.mobile",
+      "ownerId": "beat:transport",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "beat:transport",
+        "claim:transport.technical",
+        "copy:transport.nonclaim"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.transport.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:transport.reduced_motion",
+      "ownerId": "beat:transport",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "beat:transport",
+        "claim:transport.technical",
+        "copy:transport.nonclaim"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.transport.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:machine.mobile",
+      "ownerId": "beat:machine",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "beat:machine",
+        "claim:machine.technical",
+        "copy:machine.nonclaim"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.machine.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:machine.reduced_motion",
+      "ownerId": "beat:machine",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "beat:machine",
+        "claim:machine.technical",
+        "copy:machine.nonclaim"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.machine.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:representation.mobile",
+      "ownerId": "beat:representation",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "beat:representation",
+        "claim:representation.technical",
+        "copy:representation.nonclaim"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.representation.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:representation.reduced_motion",
+      "ownerId": "beat:representation",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "beat:representation",
+        "claim:representation.technical",
+        "copy:representation.nonclaim"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.representation.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:attention.mobile",
+      "ownerId": "beat:attention",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "beat:attention",
+        "claim:attention.technical",
+        "copy:attention.nonclaim"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.attention.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:attention.reduced_motion",
+      "ownerId": "beat:attention",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "beat:attention",
+        "claim:attention.technical",
+        "copy:attention.nonclaim"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.attention.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:action.mobile",
+      "ownerId": "beat:action",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "beat:action",
+        "claim:action.technical",
+        "copy:action.nonclaim"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.action.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:action.reduced_motion",
+      "ownerId": "beat:action",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "beat:action",
+        "claim:action.technical",
+        "copy:action.nonclaim"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.action.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:collective.mobile",
+      "ownerId": "beat:collective",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "beat:collective",
+        "claim:collective.technical",
+        "copy:collective.nonclaim"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.collective.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:collective.reduced_motion",
+      "ownerId": "beat:collective",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "beat:collective",
+        "claim:collective.technical",
+        "copy:collective.nonclaim"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.collective.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:intent-transport.mobile",
+      "ownerId": "handoff:intent-transport",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "handoff:intent-transport",
+        "claim:intent-transport.continuity",
+        "copy:intent-transport.nonclaim",
+        "port:intent-transport.out",
+        "port:intent-transport.in"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.intent-transport.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:intent-transport.reduced_motion",
+      "ownerId": "handoff:intent-transport",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "handoff:intent-transport",
+        "claim:intent-transport.continuity",
+        "copy:intent-transport.nonclaim",
+        "port:intent-transport.out",
+        "port:intent-transport.in"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.intent-transport.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:transport-machine.mobile",
+      "ownerId": "handoff:transport-machine",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "handoff:transport-machine",
+        "claim:transport-machine.continuity",
+        "copy:transport-machine.nonclaim",
+        "port:transport-machine.out",
+        "port:transport-machine.in"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.transport-machine.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:transport-machine.reduced_motion",
+      "ownerId": "handoff:transport-machine",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "handoff:transport-machine",
+        "claim:transport-machine.continuity",
+        "copy:transport-machine.nonclaim",
+        "port:transport-machine.out",
+        "port:transport-machine.in"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.transport-machine.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:machine-representation.mobile",
+      "ownerId": "handoff:machine-representation",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "handoff:machine-representation",
+        "claim:machine-representation.continuity",
+        "copy:machine-representation.nonclaim",
+        "port:machine-representation.out",
+        "port:machine-representation.in"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.machine-representation.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:machine-representation.reduced_motion",
+      "ownerId": "handoff:machine-representation",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "handoff:machine-representation",
+        "claim:machine-representation.continuity",
+        "copy:machine-representation.nonclaim",
+        "port:machine-representation.out",
+        "port:machine-representation.in"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.machine-representation.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:representation-attention.mobile",
+      "ownerId": "handoff:representation-attention",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "handoff:representation-attention",
+        "claim:representation-attention.continuity",
+        "copy:representation-attention.nonclaim",
+        "port:representation-attention.out",
+        "port:representation-attention.in"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.representation-attention.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:representation-attention.reduced_motion",
+      "ownerId": "handoff:representation-attention",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "handoff:representation-attention",
+        "claim:representation-attention.continuity",
+        "copy:representation-attention.nonclaim",
+        "port:representation-attention.out",
+        "port:representation-attention.in"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.representation-attention.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:attention-action.mobile",
+      "ownerId": "handoff:attention-action",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "handoff:attention-action",
+        "claim:attention-action.continuity",
+        "copy:attention-action.nonclaim",
+        "port:attention-action.out",
+        "port:attention-action.in"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.attention-action.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:attention-action.reduced_motion",
+      "ownerId": "handoff:attention-action",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "handoff:attention-action",
+        "claim:attention-action.continuity",
+        "copy:attention-action.nonclaim",
+        "port:attention-action.out",
+        "port:attention-action.in"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.attention-action.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:action-collective.mobile",
+      "ownerId": "handoff:action-collective",
+      "mode": "mobile",
+      "preservedRecordIds": [
+        "handoff:action-collective",
+        "claim:action-collective.continuity",
+        "copy:action-collective.nonclaim",
+        "port:action-collective.out",
+        "port:action-collective.in"
+      ],
+      "presentationRule": "Recompose into a single-column stage with the same identity, order, claim, and non-claim; do not crop required meaning.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.action-collective.mobile.presentation"
+      ],
+      "state": "approved"
+    },
+    {
+      "equivalentId": "equivalent:action-collective.reduced_motion",
+      "ownerId": "handoff:action-collective",
+      "mode": "reduced_motion",
+      "preservedRecordIds": [
+        "handoff:action-collective",
+        "claim:action-collective.continuity",
+        "copy:action-collective.nonclaim",
+        "port:action-collective.out",
+        "port:action-collective.in"
+      ],
+      "presentationRule": "Show the authored end state and use discrete native-scroll changes with no continuous camera movement.",
+      "detailsPath": "#sources",
+      "approvalRecordIds": [
+        "approval:equivalent.action-collective.reduced_motion.presentation"
+      ],
+      "state": "approved"
+    }
+  ],
+  "visualIntegrity": [],
+  "stateBudgets": [
+    {
+      "stateBudgetId": "state:intent",
+      "identityRecordIds": [
+        "beat:intent"
+      ],
+      "objectRecordIds": [
+        "copy:intent.label",
+        "copy:intent.nonclaim"
+      ],
+      "relationIds": [
+        "relation:intent.support"
+      ],
+      "claimRecordIds": [
+        "claim:intent.technical"
+      ],
+      "detailsFieldsAndAccessPath": "Primary label and visual relationship stay visible; source and limitation copy are available at #sources.",
+      "maxAnnotations": 2,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One reversible carrier transformation driven by normalized native-scroll progress.",
+      "equivalentRecordIds": [
+        "equivalent:intent.mobile",
+        "equivalent:intent.reduced_motion"
+      ],
+      "mobileHierarchy": "Carrier relationship, beat label, then limitation/source access.",
+      "approvalRecordIds": [
+        "approval:state.intent.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:transport",
+      "identityRecordIds": [
+        "beat:transport"
+      ],
+      "objectRecordIds": [
+        "copy:transport.label",
+        "copy:transport.nonclaim"
+      ],
+      "relationIds": [
+        "relation:transport.support"
+      ],
+      "claimRecordIds": [
+        "claim:transport.technical"
+      ],
+      "detailsFieldsAndAccessPath": "Primary label and visual relationship stay visible; source and limitation copy are available at #sources.",
+      "maxAnnotations": 2,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One reversible carrier transformation driven by normalized native-scroll progress.",
+      "equivalentRecordIds": [
+        "equivalent:transport.mobile",
+        "equivalent:transport.reduced_motion"
+      ],
+      "mobileHierarchy": "Carrier relationship, beat label, then limitation/source access.",
+      "approvalRecordIds": [
+        "approval:state.transport.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:machine",
+      "identityRecordIds": [
+        "beat:machine"
+      ],
+      "objectRecordIds": [
+        "copy:machine.label",
+        "copy:machine.nonclaim"
+      ],
+      "relationIds": [
+        "relation:machine.support"
+      ],
+      "claimRecordIds": [
+        "claim:machine.technical"
+      ],
+      "detailsFieldsAndAccessPath": "Primary label and visual relationship stay visible; source and limitation copy are available at #sources.",
+      "maxAnnotations": 2,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One reversible carrier transformation driven by normalized native-scroll progress.",
+      "equivalentRecordIds": [
+        "equivalent:machine.mobile",
+        "equivalent:machine.reduced_motion"
+      ],
+      "mobileHierarchy": "Carrier relationship, beat label, then limitation/source access.",
+      "approvalRecordIds": [
+        "approval:state.machine.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:representation",
+      "identityRecordIds": [
+        "beat:representation"
+      ],
+      "objectRecordIds": [
+        "copy:representation.label",
+        "copy:representation.nonclaim"
+      ],
+      "relationIds": [
+        "relation:representation.support"
+      ],
+      "claimRecordIds": [
+        "claim:representation.technical"
+      ],
+      "detailsFieldsAndAccessPath": "Primary label and visual relationship stay visible; source and limitation copy are available at #sources.",
+      "maxAnnotations": 2,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One reversible carrier transformation driven by normalized native-scroll progress.",
+      "equivalentRecordIds": [
+        "equivalent:representation.mobile",
+        "equivalent:representation.reduced_motion"
+      ],
+      "mobileHierarchy": "Carrier relationship, beat label, then limitation/source access.",
+      "approvalRecordIds": [
+        "approval:state.representation.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:attention",
+      "identityRecordIds": [
+        "beat:attention"
+      ],
+      "objectRecordIds": [
+        "copy:attention.label",
+        "copy:attention.nonclaim"
+      ],
+      "relationIds": [
+        "relation:attention.support"
+      ],
+      "claimRecordIds": [
+        "claim:attention.technical"
+      ],
+      "detailsFieldsAndAccessPath": "Primary label and visual relationship stay visible; source and limitation copy are available at #sources.",
+      "maxAnnotations": 2,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One reversible carrier transformation driven by normalized native-scroll progress.",
+      "equivalentRecordIds": [
+        "equivalent:attention.mobile",
+        "equivalent:attention.reduced_motion"
+      ],
+      "mobileHierarchy": "Carrier relationship, beat label, then limitation/source access.",
+      "approvalRecordIds": [
+        "approval:state.attention.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:action",
+      "identityRecordIds": [
+        "beat:action"
+      ],
+      "objectRecordIds": [
+        "copy:action.label",
+        "copy:action.nonclaim"
+      ],
+      "relationIds": [
+        "relation:action.support"
+      ],
+      "claimRecordIds": [
+        "claim:action.technical"
+      ],
+      "detailsFieldsAndAccessPath": "Primary label and visual relationship stay visible; source and limitation copy are available at #sources.",
+      "maxAnnotations": 2,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One reversible carrier transformation driven by normalized native-scroll progress.",
+      "equivalentRecordIds": [
+        "equivalent:action.mobile",
+        "equivalent:action.reduced_motion"
+      ],
+      "mobileHierarchy": "Carrier relationship, beat label, then limitation/source access.",
+      "approvalRecordIds": [
+        "approval:state.action.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:collective",
+      "identityRecordIds": [
+        "beat:collective"
+      ],
+      "objectRecordIds": [
+        "copy:collective.label",
+        "copy:collective.nonclaim"
+      ],
+      "relationIds": [
+        "relation:collective.support"
+      ],
+      "claimRecordIds": [
+        "claim:collective.technical"
+      ],
+      "detailsFieldsAndAccessPath": "Primary label and visual relationship stay visible; source and limitation copy are available at #sources.",
+      "maxAnnotations": 2,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One reversible carrier transformation driven by normalized native-scroll progress.",
+      "equivalentRecordIds": [
+        "equivalent:collective.mobile",
+        "equivalent:collective.reduced_motion"
+      ],
+      "mobileHierarchy": "Carrier relationship, beat label, then limitation/source access.",
+      "approvalRecordIds": [
+        "approval:state.collective.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:intent-transport",
+      "identityRecordIds": [
+        "handoff:intent-transport"
+      ],
+      "objectRecordIds": [
+        "port:intent-transport.out",
+        "port:intent-transport.in",
+        "copy:intent-transport.nonclaim"
+      ],
+      "relationIds": [
+        "relation:intent-transport.support"
+      ],
+      "claimRecordIds": [
+        "claim:intent-transport.continuity"
+      ],
+      "detailsFieldsAndAccessPath": "One carrier seam and one inherited relationship; the explicit non-claim remains available at #sources.",
+      "maxAnnotations": 1,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One deterministic geometry interpolation between compatible ports.",
+      "equivalentRecordIds": [
+        "equivalent:intent-transport.mobile",
+        "equivalent:intent-transport.reduced_motion"
+      ],
+      "mobileHierarchy": "Preserve matching edge and semantic order; remove depth before removing meaning.",
+      "approvalRecordIds": [
+        "approval:state.intent-transport.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:transport-machine",
+      "identityRecordIds": [
+        "handoff:transport-machine"
+      ],
+      "objectRecordIds": [
+        "port:transport-machine.out",
+        "port:transport-machine.in",
+        "copy:transport-machine.nonclaim"
+      ],
+      "relationIds": [
+        "relation:transport-machine.support"
+      ],
+      "claimRecordIds": [
+        "claim:transport-machine.continuity"
+      ],
+      "detailsFieldsAndAccessPath": "One carrier seam and one inherited relationship; the explicit non-claim remains available at #sources.",
+      "maxAnnotations": 1,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One deterministic geometry interpolation between compatible ports.",
+      "equivalentRecordIds": [
+        "equivalent:transport-machine.mobile",
+        "equivalent:transport-machine.reduced_motion"
+      ],
+      "mobileHierarchy": "Preserve matching edge and semantic order; remove depth before removing meaning.",
+      "approvalRecordIds": [
+        "approval:state.transport-machine.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:machine-representation",
+      "identityRecordIds": [
+        "handoff:machine-representation"
+      ],
+      "objectRecordIds": [
+        "port:machine-representation.out",
+        "port:machine-representation.in",
+        "copy:machine-representation.nonclaim"
+      ],
+      "relationIds": [
+        "relation:machine-representation.support"
+      ],
+      "claimRecordIds": [
+        "claim:machine-representation.continuity"
+      ],
+      "detailsFieldsAndAccessPath": "One carrier seam and one inherited relationship; the explicit non-claim remains available at #sources.",
+      "maxAnnotations": 1,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One deterministic geometry interpolation between compatible ports.",
+      "equivalentRecordIds": [
+        "equivalent:machine-representation.mobile",
+        "equivalent:machine-representation.reduced_motion"
+      ],
+      "mobileHierarchy": "Preserve matching edge and semantic order; remove depth before removing meaning.",
+      "approvalRecordIds": [
+        "approval:state.machine-representation.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:representation-attention",
+      "identityRecordIds": [
+        "handoff:representation-attention"
+      ],
+      "objectRecordIds": [
+        "port:representation-attention.out",
+        "port:representation-attention.in",
+        "copy:representation-attention.nonclaim"
+      ],
+      "relationIds": [
+        "relation:representation-attention.support"
+      ],
+      "claimRecordIds": [
+        "claim:representation-attention.continuity"
+      ],
+      "detailsFieldsAndAccessPath": "One carrier seam and one inherited relationship; the explicit non-claim remains available at #sources.",
+      "maxAnnotations": 1,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One deterministic geometry interpolation between compatible ports.",
+      "equivalentRecordIds": [
+        "equivalent:representation-attention.mobile",
+        "equivalent:representation-attention.reduced_motion"
+      ],
+      "mobileHierarchy": "Preserve matching edge and semantic order; remove depth before removing meaning.",
+      "approvalRecordIds": [
+        "approval:state.representation-attention.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:attention-action",
+      "identityRecordIds": [
+        "handoff:attention-action"
+      ],
+      "objectRecordIds": [
+        "port:attention-action.out",
+        "port:attention-action.in",
+        "copy:attention-action.nonclaim"
+      ],
+      "relationIds": [
+        "relation:attention-action.support"
+      ],
+      "claimRecordIds": [
+        "claim:attention-action.continuity"
+      ],
+      "detailsFieldsAndAccessPath": "One carrier seam and one inherited relationship; the explicit non-claim remains available at #sources.",
+      "maxAnnotations": 1,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One deterministic geometry interpolation between compatible ports.",
+      "equivalentRecordIds": [
+        "equivalent:attention-action.mobile",
+        "equivalent:attention-action.reduced_motion"
+      ],
+      "mobileHierarchy": "Preserve matching edge and semantic order; remove depth before removing meaning.",
+      "approvalRecordIds": [
+        "approval:state.attention-action.state_budget"
+      ],
+      "state": "approved"
+    },
+    {
+      "stateBudgetId": "state:action-collective",
+      "identityRecordIds": [
+        "handoff:action-collective"
+      ],
+      "objectRecordIds": [
+        "port:action-collective.out",
+        "port:action-collective.in",
+        "copy:action-collective.nonclaim"
+      ],
+      "relationIds": [
+        "relation:action-collective.support"
+      ],
+      "claimRecordIds": [
+        "claim:action-collective.continuity"
+      ],
+      "detailsFieldsAndAccessPath": "One carrier seam and one inherited relationship; the explicit non-claim remains available at #sources.",
+      "maxAnnotations": 1,
+      "maxActiveSemanticColors": 1,
+      "primaryMotion": "One deterministic geometry interpolation between compatible ports.",
+      "equivalentRecordIds": [
+        "equivalent:action-collective.mobile",
+        "equivalent:action-collective.reduced_motion"
+      ],
+      "mobileHierarchy": "Preserve matching edge and semantic order; remove depth before removing meaning.",
+      "approvalRecordIds": [
+        "approval:state.action-collective.state_budget"
+      ],
+      "state": "approved"
+    }
+  ],
+  "capsules": [],
+  "representationLinks": [
+    {
+      "representationLinkId": "representation:machine-representation",
+      "entityId": "beat:machine",
+      "fromRepresentationIds": [
+        "beat:machine"
+      ],
+      "toRepresentationIds": [
+        "beat:representation"
+      ],
+      "linkKind": "flattening",
+      "preservedEncoding": "The carrier seam and ordered object identity persist across the dimensional change.",
+      "transformRule": "A selected machine plane flattens into a representation plane while preserving one edge encoding.",
+      "intendedClaimIds": [
+        "claim:machine-representation.continuity"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:machine-representation.nonclaim"
+      ],
+      "sourceRecordIds": [
+        "source:combined-2d-3d",
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:representation.machine-representation.visual_encoding"
+      ],
+      "state": "active"
+    },
+    {
+      "representationLinkId": "representation:representation-attention",
+      "entityId": "beat:representation",
+      "fromRepresentationIds": [
+        "beat:representation"
+      ],
+      "toRepresentationIds": [
+        "beat:attention"
+      ],
+      "linkKind": "preserved_encoding",
+      "preservedEncoding": "The carrier seam and ordered object identity persist across the dimensional change.",
+      "transformRule": "Ordered representation units persist as the row on which query-key-value relationships are shown.",
+      "intendedClaimIds": [
+        "claim:representation-attention.continuity"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:representation-attention.nonclaim"
+      ],
+      "sourceRecordIds": [
+        "source:attention",
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:representation.representation-attention.visual_encoding"
+      ],
+      "state": "active"
+    }
+  ],
+  "mainlineBeats": [
+    {
+      "beatId": "beat:intent",
+      "ordinal": 1,
+      "beatKey": "intent",
+      "progressStart": 0.0,
+      "progressEnd": 0.09047619047619047,
+      "narrativeFunction": "Someone types a question: what limits how fast a model runs on one GPU? As it is typed, its parts are named: the question, its scope, and sending it. When it is sent, the text leaves the page as a request to a server.",
+      "primaryMediaMode": "dom",
+      "claimRecordIds": [
+        "claim:intent.technical"
+      ],
+      "sourceRecordIds": [
+        "source:html-forms",
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:intent.nonclaim"
+      ],
+      "entryPortIds": [
+        "port:journey.entry"
+      ],
+      "exitPortIds": [
+        "port:intent-transport.out"
+      ],
+      "stateBudgetIds": [
+        "state:intent"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:intent.mobile",
+        "equivalent:intent.reduced_motion"
+      ],
+      "approvalRecordIds": [
+        "approval:beat.intent.storyboard"
+      ],
+      "state": "approved",
+      "visibleLabelCopyId": "copy:intent.label"
+    },
+    {
+      "beatId": "beat:transport",
+      "ordinal": 2,
+      "beatKey": "transport",
+      "progressStart": 0.09047619047619047,
+      "progressEnd": 0.21428571428571427,
+      "narrativeFunction": "The request goes to a gateway, which forwards it to a queue in front of the model server. It waits while earlier requests are sent on, and leaves the queue when the server has room for it.",
+      "primaryMediaMode": "precise_2d",
+      "claimRecordIds": [
+        "claim:transport.technical"
+      ],
+      "sourceRecordIds": [
+        "source:rfc9110",
+        "source:rfc7567",
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:transport.nonclaim"
+      ],
+      "entryPortIds": [
+        "port:intent-transport.in"
+      ],
+      "exitPortIds": [
+        "port:transport-machine.out"
+      ],
+      "stateBudgetIds": [
+        "state:transport"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:transport.mobile",
+        "equivalent:transport.reduced_motion"
+      ],
+      "approvalRecordIds": [
+        "approval:beat.transport.storyboard"
+      ],
+      "state": "approved",
+      "visibleLabelCopyId": "copy:transport.label"
+    },
+    {
+      "beatId": "beat:machine",
+      "ordinal": 3,
+      "beatKey": "machine",
+      "progressStart": 0.21428571428571427,
+      "progressEnd": 0.6428571428571429,
+      "narrativeFunction": "The model server is one rack among many in a data center, in rows of racks along an aisle. Inside the server, an HGX H100 board links eight GPUs through four NVSwitch chips. When each GPU holds part of a result, AllReduce adds the parts together and leaves the same total on every GPU. Each GPU package places compute dies on top of I/O dies, next to stacks of high-bandwidth memory. A matrix multiply moves tiles of its inputs from that memory into shared memory beside the multiply-add units, and writes results back after a bounds check. The kernel shown is a 39-line CUDA teaching example for C = A × B in single precision. Each 16 × 16 block of threads loads one tile of A and one of B into shared memory, waits until all its threads have loaded, multiplies and adds, waits again, and repeats along K before storing its tile of C.",
+      "primaryMediaMode": "spatial_3d",
+      "claimRecordIds": [
+        "claim:machine.technical"
+      ],
+      "sourceRecordIds": [
+        "source:doe-datacenter-thermal",
+        "source:nvidia-fabric-manager",
+        "source:nvidia-nccl-collectives",
+        "source:nvidia-cuda-programming",
+        "source:nvidia-cuda-tiled-matmul",
+        "source:nvidia-ptx",
+        "source:amd-mi300",
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:machine.nonclaim"
+      ],
+      "entryPortIds": [
+        "port:transport-machine.in"
+      ],
+      "exitPortIds": [
+        "port:machine-representation.out"
+      ],
+      "stateBudgetIds": [
+        "state:machine"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:machine.mobile",
+        "equivalent:machine.reduced_motion"
+      ],
+      "approvalRecordIds": [
+        "approval:beat.machine.storyboard"
+      ],
+      "state": "approved",
+      "visibleLabelCopyId": "copy:machine.label"
+    },
+    {
+      "beatId": "beat:representation",
+      "ordinal": 4,
+      "beatKey": "representation",
+      "progressStart": 0.6428571428571429,
+      "progressEnd": 0.7476190476190476,
+      "narrativeFunction": "Inside the model, inputs are cut into pieces first. Text is split into short pieces, an image into square patches, and audio into short windows. An encoder turns each piece into a vector of numbers; the drawing shows six of them, two per input.",
+      "primaryMediaMode": "precise_2d",
+      "claimRecordIds": [
+        "claim:representation.technical"
+      ],
+      "sourceRecordIds": [
+        "source:vit",
+        "source:combined-2d-3d",
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:representation.nonclaim"
+      ],
+      "entryPortIds": [
+        "port:machine-representation.in"
+      ],
+      "exitPortIds": [
+        "port:representation-attention.out"
+      ],
+      "stateBudgetIds": [
+        "state:representation"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:representation.mobile",
+        "equivalent:representation.reduced_motion"
+      ],
+      "approvalRecordIds": [
+        "approval:beat.representation.storyboard"
+      ],
+      "state": "approved",
+      "visibleLabelCopyId": "copy:representation.label"
+    },
+    {
+      "beatId": "beat:attention",
+      "ordinal": 5,
+      "beatKey": "attention",
+      "progressStart": 0.7476190476190476,
+      "progressEnd": 0.861904761904762,
+      "narrativeFunction": "The six vectors pass through attention. Each position forms a query and compares it with the keys of itself and the positions before it. The comparison scores become weights, and the output for that position is the weighted sum of their values. Positions after it are masked, so it cannot use them.",
+      "primaryMediaMode": "precise_2d",
+      "claimRecordIds": [
+        "claim:attention.technical"
+      ],
+      "sourceRecordIds": [
+        "source:attention",
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:attention.nonclaim"
+      ],
+      "entryPortIds": [
+        "port:representation-attention.in"
+      ],
+      "exitPortIds": [
+        "port:attention-action.out"
+      ],
+      "stateBudgetIds": [
+        "state:attention"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:attention.mobile",
+        "equivalent:attention.reduced_motion"
+      ],
+      "approvalRecordIds": [
+        "approval:beat.attention.storyboard"
+      ],
+      "state": "approved",
+      "visibleLabelCopyId": "copy:attention.label"
+    },
+    {
+      "beatId": "beat:action",
+      "ordinal": 6,
+      "beatKey": "action",
+      "progressStart": 0.861904761904762,
+      "progressEnd": 0.9571428571428572,
+      "narrativeFunction": "The model's output stops at a review step before anything uses it. A person responsible for the system decides whether it is used.",
+      "primaryMediaMode": "dom",
+      "claimRecordIds": [
+        "claim:action.technical"
+      ],
+      "sourceRecordIds": [
+        "source:nist-ai-rmf",
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:action.nonclaim"
+      ],
+      "entryPortIds": [
+        "port:attention-action.in"
+      ],
+      "exitPortIds": [
+        "port:action-collective.out"
+      ],
+      "stateBudgetIds": [
+        "state:action"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:action.mobile",
+        "equivalent:action.reduced_motion"
+      ],
+      "approvalRecordIds": [
+        "approval:beat.action.storyboard"
+      ],
+      "state": "approved",
+      "visibleLabelCopyId": "copy:action.label"
+    },
+    {
+      "beatId": "beat:collective",
+      "ordinal": 7,
+      "beatKey": "collective",
+      "progressStart": 0.9571428571428572,
+      "progressEnd": 1.0,
+      "narrativeFunction": "The society's research areas follow the same steps, from networks and systems to model theory and evaluation. Member and publication records will be listed once they are confirmed.",
+      "primaryMediaMode": "dom",
+      "claimRecordIds": [
+        "claim:collective.technical"
+      ],
+      "sourceRecordIds": [
+        "source:wcag22",
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:collective.nonclaim"
+      ],
+      "entryPortIds": [
+        "port:action-collective.in"
+      ],
+      "exitPortIds": [
+        "port:journey.exit"
+      ],
+      "stateBudgetIds": [
+        "state:collective"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:collective.mobile",
+        "equivalent:collective.reduced_motion"
+      ],
+      "approvalRecordIds": [
+        "approval:beat.collective.storyboard"
+      ],
+      "state": "approved",
+      "visibleLabelCopyId": "copy:collective.label"
+    }
+  ],
+  "cardInsertionSlots": [],
+  "overlayCardAssignments": [],
+  "ports": [
+    {
+      "portId": "port:intent-transport.out",
+      "ownerBeatId": "beat:intent",
+      "family": "edge",
+      "semanticOwnerId": "beat:intent",
+      "matchingKey": "carrier-seam",
+      "role": "exit",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.intent-transport.out.transition"
+      ]
+    },
+    {
+      "portId": "port:intent-transport.in",
+      "ownerBeatId": "beat:transport",
+      "family": "line",
+      "semanticOwnerId": "beat:transport",
+      "matchingKey": "carrier-seam",
+      "role": "entry",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.intent-transport.in.transition"
+      ]
+    },
+    {
+      "portId": "port:transport-machine.out",
+      "ownerBeatId": "beat:transport",
+      "family": "seam",
+      "semanticOwnerId": "beat:transport",
+      "matchingKey": "carrier-seam",
+      "role": "exit",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.transport-machine.out.transition"
+      ]
+    },
+    {
+      "portId": "port:transport-machine.in",
+      "ownerBeatId": "beat:machine",
+      "family": "seam",
+      "semanticOwnerId": "beat:machine",
+      "matchingKey": "carrier-seam",
+      "role": "entry",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.transport-machine.in.transition"
+      ]
+    },
+    {
+      "portId": "port:machine-representation.out",
+      "ownerBeatId": "beat:machine",
+      "family": "plane",
+      "semanticOwnerId": "beat:machine",
+      "matchingKey": "carrier-seam",
+      "role": "exit",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.machine-representation.out.transition"
+      ]
+    },
+    {
+      "portId": "port:machine-representation.in",
+      "ownerBeatId": "beat:representation",
+      "family": "plane",
+      "semanticOwnerId": "beat:representation",
+      "matchingKey": "carrier-seam",
+      "role": "entry",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.machine-representation.in.transition"
+      ]
+    },
+    {
+      "portId": "port:representation-attention.out",
+      "ownerBeatId": "beat:representation",
+      "family": "axis",
+      "semanticOwnerId": "beat:representation",
+      "matchingKey": "carrier-seam",
+      "role": "exit",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.representation-attention.out.transition"
+      ]
+    },
+    {
+      "portId": "port:representation-attention.in",
+      "ownerBeatId": "beat:attention",
+      "family": "axis",
+      "semanticOwnerId": "beat:attention",
+      "matchingKey": "carrier-seam",
+      "role": "entry",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.representation-attention.in.transition"
+      ]
+    },
+    {
+      "portId": "port:attention-action.out",
+      "ownerBeatId": "beat:attention",
+      "family": "grid",
+      "semanticOwnerId": "beat:attention",
+      "matchingKey": "carrier-seam",
+      "role": "exit",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.attention-action.out.transition"
+      ]
+    },
+    {
+      "portId": "port:attention-action.in",
+      "ownerBeatId": "beat:action",
+      "family": "grid",
+      "semanticOwnerId": "beat:action",
+      "matchingKey": "carrier-seam",
+      "role": "entry",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.attention-action.in.transition"
+      ]
+    },
+    {
+      "portId": "port:action-collective.out",
+      "ownerBeatId": "beat:action",
+      "family": "edge",
+      "semanticOwnerId": "beat:action",
+      "matchingKey": "carrier-seam",
+      "role": "exit",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.action-collective.out.transition"
+      ]
+    },
+    {
+      "portId": "port:action-collective.in",
+      "ownerBeatId": "beat:collective",
+      "family": "edge",
+      "semanticOwnerId": "beat:collective",
+      "matchingKey": "carrier-seam",
+      "role": "entry",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d",
+        "spatial_3d",
+        "mixed"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "validityState": "approved",
+      "approvalRecordIds": [
+        "approval:port.action-collective.in.transition"
+      ]
+    },
+    {
+      "portId": "port:journey.entry",
+      "ownerBeatId": "beat:intent",
+      "family": "edge",
+      "role": "entry",
+      "semanticOwnerId": "beat:intent",
+      "matchingKey": "journey-boundary",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:port.journey.entry.transition"
+      ],
+      "validityState": "approved"
+    },
+    {
+      "portId": "port:journey.exit",
+      "ownerBeatId": "beat:collective",
+      "family": "axis",
+      "role": "exit",
+      "semanticOwnerId": "beat:collective",
+      "matchingKey": "journey-boundary",
+      "geometryUnitsOrTransform": "Normalized viewport percentage endpoints; geometry is responsive and not a physical scale.",
+      "compatibilityDirection": "bidirectional",
+      "supportedMedia": [
+        "dom",
+        "precise_2d"
+      ],
+      "supportedViewports": [
+        "desktop",
+        "mobile",
+        "reflow"
+      ],
+      "supportedMotionModes": [
+        "full",
+        "reduced"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:port.journey.exit.transition"
+      ],
+      "validityState": "approved"
+    }
+  ],
+  "neutralBridges": [],
+  "portCompatibility": [
+    {
+      "compatibilityId": "compatibility:intent-transport",
+      "fromPortId": "port:intent-transport.out",
+      "toPortId": "port:intent-transport.in",
+      "direction": "bidirectional",
+      "relationIds": [
+        "relation:intent-transport.support"
+      ],
+      "validatorVersion": "prototype-port-validator/1",
+      "result": "compatible",
+      "reason": "Both ports preserve the carrier-seam matching key and have approved desktop, mobile, reflow, full-motion, and reduced-motion equivalents.",
+      "approvalRecordIds": [
+        "approval:compatibility.intent-transport.transition"
+      ],
+      "state": "approved",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ]
+    },
+    {
+      "compatibilityId": "compatibility:transport-machine",
+      "fromPortId": "port:transport-machine.out",
+      "toPortId": "port:transport-machine.in",
+      "direction": "bidirectional",
+      "relationIds": [
+        "relation:transport-machine.support"
+      ],
+      "validatorVersion": "prototype-port-validator/1",
+      "result": "compatible",
+      "reason": "Both ports preserve the carrier-seam matching key and have approved desktop, mobile, reflow, full-motion, and reduced-motion equivalents.",
+      "approvalRecordIds": [
+        "approval:compatibility.transport-machine.transition"
+      ],
+      "state": "approved",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ]
+    },
+    {
+      "compatibilityId": "compatibility:machine-representation",
+      "fromPortId": "port:machine-representation.out",
+      "toPortId": "port:machine-representation.in",
+      "direction": "bidirectional",
+      "relationIds": [
+        "relation:machine-representation.support"
+      ],
+      "validatorVersion": "prototype-port-validator/1",
+      "result": "compatible",
+      "reason": "Both ports preserve the carrier-seam matching key and have approved desktop, mobile, reflow, full-motion, and reduced-motion equivalents.",
+      "approvalRecordIds": [
+        "approval:compatibility.machine-representation.transition"
+      ],
+      "state": "approved",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ]
+    },
+    {
+      "compatibilityId": "compatibility:representation-attention",
+      "fromPortId": "port:representation-attention.out",
+      "toPortId": "port:representation-attention.in",
+      "direction": "bidirectional",
+      "relationIds": [
+        "relation:representation-attention.support"
+      ],
+      "validatorVersion": "prototype-port-validator/1",
+      "result": "compatible",
+      "reason": "Both ports preserve the carrier-seam matching key and have approved desktop, mobile, reflow, full-motion, and reduced-motion equivalents.",
+      "approvalRecordIds": [
+        "approval:compatibility.representation-attention.transition"
+      ],
+      "state": "approved",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ]
+    },
+    {
+      "compatibilityId": "compatibility:attention-action",
+      "fromPortId": "port:attention-action.out",
+      "toPortId": "port:attention-action.in",
+      "direction": "bidirectional",
+      "relationIds": [
+        "relation:attention-action.support"
+      ],
+      "validatorVersion": "prototype-port-validator/1",
+      "result": "compatible",
+      "reason": "Both ports preserve the carrier-seam matching key and have approved desktop, mobile, reflow, full-motion, and reduced-motion equivalents.",
+      "approvalRecordIds": [
+        "approval:compatibility.attention-action.transition"
+      ],
+      "state": "approved",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ]
+    },
+    {
+      "compatibilityId": "compatibility:action-collective",
+      "fromPortId": "port:action-collective.out",
+      "toPortId": "port:action-collective.in",
+      "direction": "bidirectional",
+      "relationIds": [
+        "relation:action-collective.support"
+      ],
+      "validatorVersion": "prototype-port-validator/1",
+      "result": "compatible",
+      "reason": "Both ports preserve the carrier-seam matching key and have approved desktop, mobile, reflow, full-motion, and reduced-motion equivalents.",
+      "approvalRecordIds": [
+        "approval:compatibility.action-collective.transition"
+      ],
+      "state": "approved",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ]
+    }
+  ],
+  "mainlineTransitions": [
+    {
+      "handoffId": "handoff:intent-transport",
+      "fromBeatId": "beat:intent",
+      "toBeatId": "beat:transport",
+      "claimRecordIds": [
+        "claim:intent-transport.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:intent-transport.nonclaim"
+      ],
+      "fromPortId": "port:intent-transport.out",
+      "toPortId": "port:intent-transport.in",
+      "compatibilityId": "compatibility:intent-transport",
+      "representationLinkIds": [],
+      "stateBudgetIds": [
+        "state:intent-transport"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:intent-transport.mobile",
+        "equivalent:intent-transport.reduced_motion"
+      ],
+      "transitionBehaviorId": "transition:intent-transport",
+      "approvalRecordIds": [
+        "approval:handoff.intent-transport.transition"
+      ],
+      "state": "approved"
+    },
+    {
+      "handoffId": "handoff:transport-machine",
+      "fromBeatId": "beat:transport",
+      "toBeatId": "beat:machine",
+      "claimRecordIds": [
+        "claim:transport-machine.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:transport-machine.nonclaim"
+      ],
+      "fromPortId": "port:transport-machine.out",
+      "toPortId": "port:transport-machine.in",
+      "compatibilityId": "compatibility:transport-machine",
+      "representationLinkIds": [],
+      "stateBudgetIds": [
+        "state:transport-machine"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:transport-machine.mobile",
+        "equivalent:transport-machine.reduced_motion"
+      ],
+      "transitionBehaviorId": "transition:transport-machine",
+      "approvalRecordIds": [
+        "approval:handoff.transport-machine.transition"
+      ],
+      "state": "approved"
+    },
+    {
+      "handoffId": "handoff:machine-representation",
+      "fromBeatId": "beat:machine",
+      "toBeatId": "beat:representation",
+      "claimRecordIds": [
+        "claim:machine-representation.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:machine-representation.nonclaim"
+      ],
+      "fromPortId": "port:machine-representation.out",
+      "toPortId": "port:machine-representation.in",
+      "compatibilityId": "compatibility:machine-representation",
+      "representationLinkIds": [
+        "representation:machine-representation"
+      ],
+      "stateBudgetIds": [
+        "state:machine-representation"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:machine-representation.mobile",
+        "equivalent:machine-representation.reduced_motion"
+      ],
+      "transitionBehaviorId": "transition:machine-representation",
+      "approvalRecordIds": [
+        "approval:handoff.machine-representation.transition"
+      ],
+      "state": "approved"
+    },
+    {
+      "handoffId": "handoff:representation-attention",
+      "fromBeatId": "beat:representation",
+      "toBeatId": "beat:attention",
+      "claimRecordIds": [
+        "claim:representation-attention.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:representation-attention.nonclaim"
+      ],
+      "fromPortId": "port:representation-attention.out",
+      "toPortId": "port:representation-attention.in",
+      "compatibilityId": "compatibility:representation-attention",
+      "representationLinkIds": [
+        "representation:representation-attention"
+      ],
+      "stateBudgetIds": [
+        "state:representation-attention"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:representation-attention.mobile",
+        "equivalent:representation-attention.reduced_motion"
+      ],
+      "transitionBehaviorId": "transition:representation-attention",
+      "approvalRecordIds": [
+        "approval:handoff.representation-attention.transition"
+      ],
+      "state": "approved"
+    },
+    {
+      "handoffId": "handoff:attention-action",
+      "fromBeatId": "beat:attention",
+      "toBeatId": "beat:action",
+      "claimRecordIds": [
+        "claim:attention-action.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:attention-action.nonclaim"
+      ],
+      "fromPortId": "port:attention-action.out",
+      "toPortId": "port:attention-action.in",
+      "compatibilityId": "compatibility:attention-action",
+      "representationLinkIds": [],
+      "stateBudgetIds": [
+        "state:attention-action"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:attention-action.mobile",
+        "equivalent:attention-action.reduced_motion"
+      ],
+      "transitionBehaviorId": "transition:attention-action",
+      "approvalRecordIds": [
+        "approval:handoff.attention-action.transition"
+      ],
+      "state": "approved"
+    },
+    {
+      "handoffId": "handoff:action-collective",
+      "fromBeatId": "beat:action",
+      "toBeatId": "beat:collective",
+      "claimRecordIds": [
+        "claim:action-collective.continuity"
+      ],
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "explicitNonClaimCopyIds": [
+        "copy:action-collective.nonclaim"
+      ],
+      "fromPortId": "port:action-collective.out",
+      "toPortId": "port:action-collective.in",
+      "compatibilityId": "compatibility:action-collective",
+      "representationLinkIds": [],
+      "stateBudgetIds": [
+        "state:action-collective"
+      ],
+      "equivalentRecordIds": [
+        "equivalent:action-collective.mobile",
+        "equivalent:action-collective.reduced_motion"
+      ],
+      "transitionBehaviorId": "transition:action-collective",
+      "approvalRecordIds": [
+        "approval:handoff.action-collective.transition"
+      ],
+      "state": "approved"
+    }
+  ],
+  "mainlinePaths": [
+    {
+      "mainlinePathId": "path:authored-mainline-v1",
+      "version": "1.0.0-prototype",
+      "storyboardVersion": "authored-signal-descent-v1",
+      "beatIds": [
+        "beat:intent",
+        "beat:transport",
+        "beat:machine",
+        "beat:representation",
+        "beat:attention",
+        "beat:action",
+        "beat:collective"
+      ],
+      "handoffIds": [
+        "handoff:intent-transport",
+        "handoff:transport-machine",
+        "handoff:machine-representation",
+        "handoff:representation-attention",
+        "handoff:attention-action",
+        "handoff:action-collective"
+      ],
+      "slotIds": [],
+      "selectionState": "approved",
+      "approvalRecordIds": [
+        "approval:path.authored-mainline-v1.path"
+      ]
+    }
+  ],
+  "releaseManifests": [],
+  "transitionBehaviors": [
+    {
+      "transitionBehaviorId": "transition:intent-transport",
+      "forwardBehavior": "The committed caret edge extends into an admission line without claiming that every intent becomes a request.",
+      "reverseBehavior": "Apply the exact inverse geometry and restore the preceding beat without replaying an independent timeline.",
+      "reducedMotionEquivalentId": "equivalent:intent-transport.reduced_motion",
+      "mobileEquivalentId": "equivalent:intent-transport.mobile",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:transition.intent-transport.transition"
+      ],
+      "state": "approved"
+    },
+    {
+      "transitionBehaviorId": "transition:transport-machine",
+      "forwardBehavior": "The selected route seam becomes a physical section edge to connect abstract routing with spatial infrastructure.",
+      "reverseBehavior": "Apply the exact inverse geometry and restore the preceding beat without replaying an independent timeline.",
+      "reducedMotionEquivalentId": "equivalent:transport-machine.reduced_motion",
+      "mobileEquivalentId": "equivalent:transport-machine.mobile",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:transition.transport-machine.transition"
+      ],
+      "state": "approved"
+    },
+    {
+      "transitionBehaviorId": "transition:machine-representation",
+      "forwardBehavior": "A selected machine plane flattens into a representation plane while preserving one edge encoding.",
+      "reverseBehavior": "Apply the exact inverse geometry and restore the preceding beat without replaying an independent timeline.",
+      "reducedMotionEquivalentId": "equivalent:machine-representation.reduced_motion",
+      "mobileEquivalentId": "equivalent:machine-representation.mobile",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:transition.machine-representation.transition"
+      ],
+      "state": "approved"
+    },
+    {
+      "transitionBehaviorId": "transition:representation-attention",
+      "forwardBehavior": "Ordered representation units persist as the row on which query-key-value relationships are shown.",
+      "reverseBehavior": "Apply the exact inverse geometry and restore the preceding beat without replaying an independent timeline.",
+      "reducedMotionEquivalentId": "equivalent:representation-attention.reduced_motion",
+      "mobileEquivalentId": "equivalent:representation-attention.mobile",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:transition.representation-attention.transition"
+      ],
+      "state": "approved"
+    },
+    {
+      "transitionBehaviorId": "transition:attention-action",
+      "forwardBehavior": "The selected output relation resolves into an interface divider and an explicit responsibility boundary.",
+      "reverseBehavior": "Apply the exact inverse geometry and restore the preceding beat without replaying an independent timeline.",
+      "reducedMotionEquivalentId": "equivalent:attention-action.reduced_motion",
+      "mobileEquivalentId": "equivalent:attention-action.mobile",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:transition.attention-action.transition"
+      ],
+      "state": "approved"
+    },
+    {
+      "transitionBehaviorId": "transition:action-collective",
+      "forwardBehavior": "The responsibility divider continues as the rail for direct, ordinary access to verified club records.",
+      "reverseBehavior": "Apply the exact inverse geometry and restore the preceding beat without replaying an independent timeline.",
+      "reducedMotionEquivalentId": "equivalent:action-collective.reduced_motion",
+      "mobileEquivalentId": "equivalent:action-collective.mobile",
+      "sourceRecordIds": [
+        "source:scenario-v2"
+      ],
+      "approvalRecordIds": [
+        "approval:transition.action-collective.transition"
+      ],
+      "state": "approved"
+    }
+  ],
+  "validationArtifacts": []
+}

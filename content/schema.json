@@ -1,0 +1,4491 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://scsc.invalid/schema/content-mainline-2.1.0.json",
+  "title": "SCSC authored technical mainline and evidence cards",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "datasetId",
+    "sources",
+    "approvals",
+    "domainTags",
+    "members",
+    "projects",
+    "evidence",
+    "claims",
+    "copyBlocks",
+    "rights",
+    "consents",
+    "media",
+    "mediaVariants",
+    "mediaAlternatives",
+    "publications",
+    "relations",
+    "presentationEquivalents",
+    "visualIntegrity",
+    "stateBudgets",
+    "capsules",
+    "representationLinks",
+    "mainlineBeats",
+    "cardInsertionSlots",
+    "overlayCardAssignments",
+    "ports",
+    "neutralBridges",
+    "portCompatibility",
+    "mainlineTransitions",
+    "mainlinePaths",
+    "releaseManifests",
+    "transitionBehaviors",
+    "validationArtifacts"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "2.1.0"
+    },
+    "datasetId": {
+      "type": "string",
+      "pattern": "^dataset:[A-Za-z0-9._-]+$"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/SourceRecord"
+      },
+      "uniqueItems": true
+    },
+    "approvals": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ApprovalRecord"
+      },
+      "uniqueItems": true
+    },
+    "domainTags": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/DomainTagRecord"
+      },
+      "uniqueItems": true
+    },
+    "members": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/MemberRecord"
+      },
+      "uniqueItems": true
+    },
+    "projects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ProjectRecord"
+      },
+      "uniqueItems": true
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/EvidenceRecord"
+      },
+      "uniqueItems": true
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ClaimRecord"
+      },
+      "uniqueItems": true
+    },
+    "copyBlocks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/CopyBlock"
+      },
+      "uniqueItems": true
+    },
+    "rights": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/RightsRecord"
+      },
+      "uniqueItems": true
+    },
+    "consents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ConsentRecord"
+      },
+      "uniqueItems": true
+    },
+    "media": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/MediaRecord"
+      },
+      "uniqueItems": true
+    },
+    "mediaVariants": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/MediaVariantRecord"
+      },
+      "uniqueItems": true
+    },
+    "mediaAlternatives": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/MediaAlternativeRecord"
+      },
+      "uniqueItems": true
+    },
+    "publications": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/PublicationRecord"
+      },
+      "uniqueItems": true
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/RelationRecord"
+      },
+      "uniqueItems": true
+    },
+    "presentationEquivalents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/PresentationEquivalentRecord"
+      },
+      "uniqueItems": true
+    },
+    "visualIntegrity": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/VisualIntegrityRecord"
+      },
+      "uniqueItems": true
+    },
+    "stateBudgets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/StateBudgetRecord"
+      },
+      "uniqueItems": true
+    },
+    "capsules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/CapsuleRecord"
+      },
+      "uniqueItems": true
+    },
+    "representationLinks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/RepresentationLinkRecord"
+      },
+      "uniqueItems": true
+    },
+    "mainlineBeats": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/MainlineBeatRecord"
+      }
+    },
+    "cardInsertionSlots": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/CardInsertionSlotRecord"
+      }
+    },
+    "overlayCardAssignments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/OverlayCardAssignmentRecord"
+      }
+    },
+    "ports": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/PortRecord"
+      },
+      "uniqueItems": true
+    },
+    "neutralBridges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/NeutralBridgeRecord"
+      },
+      "uniqueItems": true
+    },
+    "portCompatibility": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/PortCompatibilityRecord"
+      },
+      "uniqueItems": true
+    },
+    "mainlineTransitions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/MainlineTransitionRecord"
+      }
+    },
+    "mainlinePaths": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/MainlinePathRecord"
+      }
+    },
+    "releaseManifests": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ReleaseManifest"
+      },
+      "uniqueItems": true
+    },
+    "transitionBehaviors": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/TransitionBehaviorRecord"
+      },
+      "uniqueItems": true
+    },
+    "validationArtifacts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ValidationArtifactRecord"
+      },
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "SourceRecord": {
+      "type": "object",
+      "required": [
+        "sourceId",
+        "sourceType",
+        "canonicalLocator",
+        "availabilityState",
+        "verificationOwner"
+      ],
+      "properties": {
+        "sourceId": {
+          "type": "string",
+          "pattern": "^source:[A-Za-z0-9._-]+$"
+        },
+        "sourceType": {
+          "type": "string",
+          "enum": [
+            "web",
+            "publication",
+            "member_supplied",
+            "repository",
+            "dataset",
+            "physical_artifact",
+            "other"
+          ]
+        },
+        "canonicalLocator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publisherOrOwner": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authoredAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "retrievedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "checksumOrVersion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "preciseLocators": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "availabilityState": {
+          "type": "string",
+          "enum": [
+            "available",
+            "unavailable",
+            "superseded",
+            "disputed"
+          ]
+        },
+        "replacementSourceId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^source:[A-Za-z0-9._-]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verificationOwner": {
+          "type": "string",
+          "pattern": "^approval:[A-Za-z0-9._-]+$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ApprovalRecord": {
+      "type": "object",
+      "required": [
+        "approvalId",
+        "subjectId",
+        "approvalType",
+        "approver",
+        "state",
+        "approvedAt",
+        "subjectType"
+      ],
+      "properties": {
+        "approvalId": {
+          "type": "string",
+          "pattern": "^approval:[A-Za-z0-9._-]+$"
+        },
+        "subjectId": {
+          "$ref": "#/$defs/ApprovableRecordId"
+        },
+        "approvalType": {
+          "type": "string",
+          "enum": [
+            "card_assignment",
+            "claim",
+            "consent",
+            "copy",
+            "identity",
+            "media_use",
+            "metadata",
+            "path",
+            "presentation",
+            "relation",
+            "release",
+            "rights",
+            "role",
+            "scenario_selection",
+            "state_budget",
+            "storyboard",
+            "transition",
+            "validation",
+            "visual_encoding"
+          ]
+        },
+        "approver": {
+          "type": "string",
+          "minLength": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "approved",
+            "pending",
+            "revoked",
+            "expired",
+            "rejected"
+          ]
+        },
+        "approvedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "expiresAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revokedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "subjectType": {
+          "type": "string",
+          "enum": [
+            "source",
+            "domain",
+            "member",
+            "project",
+            "evidence",
+            "claim",
+            "copy",
+            "rights",
+            "consent",
+            "media",
+            "media_variant",
+            "media_alternative",
+            "publication",
+            "relation",
+            "presentation_equivalent",
+            "visual_integrity",
+            "state_budget",
+            "capsule",
+            "representation_link",
+            "mainline_beat",
+            "card_insertion_slot",
+            "overlay_card_assignment",
+            "port",
+            "bridge",
+            "compatibility",
+            "mainline_transition",
+            "mainline_path",
+            "release",
+            "transition_behavior",
+            "validation_artifact"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "source"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^source:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "metadata",
+                  "validation"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "domain"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^domain:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "metadata",
+                  "claim"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "member"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^member:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "identity",
+                  "role",
+                  "metadata"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "project"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^project:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "metadata",
+                  "claim"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "evidence"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^evidence:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "claim",
+                  "validation",
+                  "metadata"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "claim"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^claim:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "claim"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "copy"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^copy:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "copy"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "rights"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^rights:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "rights"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "consent"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^consent:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "consent"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "media"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^media:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "media_use",
+                  "metadata"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "media_variant"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^variant:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "media_use",
+                  "metadata"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "media_alternative"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^alternative:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "media_use",
+                  "presentation",
+                  "validation"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "publication"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^publication:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "metadata",
+                  "copy"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "relation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^relation:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "relation",
+                  "claim"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "presentation_equivalent"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^equivalent:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "presentation",
+                  "validation"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "visual_integrity"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^visual:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "visual_encoding",
+                  "validation"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "state_budget"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^state:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "state_budget",
+                  "validation"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "capsule"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^capsule:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "card_assignment",
+                  "presentation",
+                  "metadata"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "representation_link"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^representation:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "visual_encoding",
+                  "validation"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "mainline_beat"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^beat:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "storyboard",
+                  "claim"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "card_insertion_slot"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^slot:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "storyboard",
+                  "card_assignment"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "overlay_card_assignment"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^assignment:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "card_assignment"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "port"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^port:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "transition",
+                  "validation"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "bridge"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^bridge:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "transition",
+                  "validation"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "compatibility"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^compatibility:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "transition",
+                  "validation"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "mainline_transition"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^handoff:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "transition",
+                  "storyboard"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "mainline_path"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^path:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "path",
+                  "scenario_selection",
+                  "storyboard"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "release"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^release:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "release"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "transition_behavior"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^transition:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "transition",
+                  "presentation"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subjectType": {
+                "const": "validation_artifact"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subjectId": {
+                "pattern": "^validation:[A-Za-z0-9._-]+$"
+              },
+              "approvalType": {
+                "enum": [
+                  "validation"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "DomainTagRecord": {
+      "type": "object",
+      "required": [
+        "domainTagId",
+        "label",
+        "tagType",
+        "claimRecordIds",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "domainTagId": {
+          "type": "string",
+          "pattern": "^domain:[A-Za-z0-9._-]+$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tagType": {
+          "type": "string",
+          "enum": [
+            "neutral_coverage",
+            "member_approved_expertise"
+          ]
+        },
+        "claimRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "invalidated"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "tagType": {
+                "const": "member_approved_expertise"
+              }
+            },
+            "required": [
+              "tagType"
+            ]
+          },
+          "then": {
+            "properties": {
+              "claimRecordIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^claim:[A-Za-z0-9._-]+$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "MemberRecord": {
+      "type": "object",
+      "required": [
+        "memberId",
+        "approvedDisplayName",
+        "approvedRole",
+        "domainTagIds",
+        "approvalRecordIds"
+      ],
+      "properties": {
+        "memberId": {
+          "type": "string",
+          "pattern": "^member:[A-Za-z0-9._-]+$"
+        },
+        "approvedDisplayName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approvedRole": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domainTagIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^domain:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "humanMediaIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^media:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "projectIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^project:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "publicationIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^publication:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "relationIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^relation:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "ProjectRecord": {
+      "type": "object",
+      "required": [
+        "projectId",
+        "title",
+        "memberIds",
+        "domainTagIds",
+        "descriptionClaimIds",
+        "evidenceIds",
+        "sourceRecordIds",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "projectId": {
+          "type": "string",
+          "pattern": "^project:[A-Za-z0-9._-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "memberIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^member:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "domainTagIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^domain:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "relationIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^relation:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "descriptionClaimIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^evidence:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "publicationIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^publication:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "canonicalUrl": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uri"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "completed",
+            "paused",
+            "invalidated"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "EvidenceRecord": {
+      "type": "object",
+      "required": [
+        "evidenceId",
+        "evidenceType",
+        "sourceRecordIds",
+        "claimRecordIds",
+        "approvalRecordIds",
+        "validityState"
+      ],
+      "oneOf": [
+        {
+          "required": [
+            "projectId",
+            "memberIds"
+          ],
+          "not": {
+            "required": [
+              "ownerRecordId"
+            ]
+          }
+        },
+        {
+          "required": [
+            "ownerRecordId"
+          ],
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "projectId"
+                ]
+              },
+              {
+                "required": [
+                  "memberIds"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "properties": {
+        "evidenceId": {
+          "type": "string",
+          "pattern": "^evidence:[A-Za-z0-9._-]+$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^project:[A-Za-z0-9._-]+$"
+        },
+        "memberIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^member:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "ownerRecordId": {
+          "type": "string",
+          "pattern": "^(beat|handoff|representation|port):[A-Za-z0-9._-]+$"
+        },
+        "evidenceType": {
+          "type": "string",
+          "enum": [
+            "artifact",
+            "experiment",
+            "interface",
+            "figure",
+            "document",
+            "system",
+            "environment",
+            "result",
+            "other"
+          ]
+        },
+        "mediaIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^media:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "claimRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "visualIntegrityRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^visual:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "rightsRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^rights:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "consentRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^consent:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "validityState": {
+          "type": "string",
+          "enum": [
+            "valid",
+            "invalidated",
+            "disputed"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "ClaimRecord": {
+      "type": "object",
+      "required": [
+        "claimId",
+        "entityId",
+        "claimType",
+        "sourceRecordIds",
+        "preciseLocator",
+        "verificationState",
+        "approvalRecordIds",
+        "invalidationState"
+      ],
+      "properties": {
+        "claimId": {
+          "type": "string",
+          "pattern": "^claim:[A-Za-z0-9._-]+$"
+        },
+        "entityId": {
+          "$ref": "#/$defs/TypedRecordId"
+        },
+        "claimType": {
+          "type": "string",
+          "enum": [
+            "identity",
+            "role",
+            "project_description",
+            "result",
+            "relation",
+            "domain",
+            "editorial"
+          ]
+        },
+        "claimText": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "preciseLocator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verifiedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verificationState": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "pending",
+            "disputed",
+            "failed"
+          ]
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "invalidationState": {
+          "type": "string",
+          "enum": [
+            "active",
+            "invalidated",
+            "superseded"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "CopyBlock": {
+      "type": "object",
+      "required": [
+        "copyId",
+        "category",
+        "text",
+        "claimRecordIds",
+        "sourceRecordIds",
+        "approvalRecordIds",
+        "editorialOwner"
+      ],
+      "properties": {
+        "copyId": {
+          "type": "string",
+          "pattern": "^copy:[A-Za-z0-9._-]+$"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "quote",
+            "faithful_paraphrase",
+            "editorial_frame",
+            "explicit_nonclaim"
+          ]
+        },
+        "speakerOrAuthor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "claimRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "preciseLocator": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "translationAndOmissionNotes": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "editorialOwner": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visibleAttributionRule": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "enum": [
+                  "quote",
+                  "faithful_paraphrase"
+                ]
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "required": [
+              "speakerOrAuthor",
+              "preciseLocator"
+            ],
+            "properties": {
+              "speakerOrAuthor": {
+                "type": "string",
+                "minLength": 1
+              },
+              "preciseLocator": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "RightsRecord": {
+      "type": "object",
+      "required": [
+        "rightsId",
+        "assetId",
+        "ownershipOrLicenseBasis",
+        "permittedMedia",
+        "permittedChannels",
+        "state",
+        "approvalRecordIds"
+      ],
+      "properties": {
+        "rightsId": {
+          "type": "string",
+          "pattern": "^rights:[A-Za-z0-9._-]+$"
+        },
+        "licensor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assetId": {
+          "$ref": "#/$defs/TypedRecordId"
+        },
+        "ownershipOrLicenseBasis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "permittedMedia": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "permittedChannels": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "permittedTerritories": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "derivativeCropTranslationPermission": {
+          "type": "string",
+          "enum": [
+            "allowed",
+            "restricted",
+            "forbidden"
+          ]
+        },
+        "attribution": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "startsAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "expiresAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revokedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verifiedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "expired",
+            "revoked",
+            "disputed"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "ConsentRecord": {
+      "type": "object",
+      "required": [
+        "consentId",
+        "personId",
+        "mediaIds",
+        "permittedUses",
+        "permittedChannels",
+        "state",
+        "approvalRecordIds"
+      ],
+      "properties": {
+        "consentId": {
+          "type": "string",
+          "pattern": "^consent:[A-Za-z0-9._-]+$"
+        },
+        "personId": {
+          "type": "string",
+          "pattern": "^member:[A-Za-z0-9._-]+$"
+        },
+        "mediaIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^media:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "permittedUses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "permittedChannels": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "nameImageVoiceQuoteScope": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "derivativeCropTranslationPermission": {
+          "type": "string",
+          "enum": [
+            "allowed",
+            "restricted",
+            "forbidden"
+          ]
+        },
+        "startsAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "expiresAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revokedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approvedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "expired",
+            "revoked",
+            "disputed"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "MediaVariantRecord": {
+      "type": "object",
+      "required": [
+        "variantId",
+        "mediaId",
+        "locator",
+        "mimeType",
+        "width",
+        "height",
+        "derivativeKind"
+      ],
+      "properties": {
+        "variantId": {
+          "type": "string",
+          "pattern": "^variant:[A-Za-z0-9._-]+$"
+        },
+        "mediaId": {
+          "type": "string",
+          "pattern": "^media:[A-Za-z0-9._-]+$"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mimeType": {
+          "type": "string",
+          "minLength": 1
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "durationSeconds": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "bytes": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "derivativeKind": {
+          "type": "string",
+          "enum": [
+            "original",
+            "crop",
+            "thumbnail",
+            "poster",
+            "transcode",
+            "reduced_motion",
+            "mobile"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "MediaAlternativeRecord": {
+      "type": "object",
+      "required": [
+        "alternativeId",
+        "mediaId",
+        "alternativeType",
+        "contentOrLocator",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "alternativeId": {
+          "type": "string",
+          "pattern": "^alternative:[A-Za-z0-9._-]+$"
+        },
+        "mediaId": {
+          "type": "string",
+          "pattern": "^media:[A-Za-z0-9._-]+$"
+        },
+        "alternativeType": {
+          "type": "string",
+          "enum": [
+            "alt_text",
+            "long_description",
+            "structured_description",
+            "captions",
+            "transcript",
+            "audio_description",
+            "static_equivalent"
+          ]
+        },
+        "contentOrLocator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "language": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "incomplete",
+            "invalidated"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "MediaRecord": {
+      "type": "object",
+      "required": [
+        "mediaId",
+        "ownerEntityId",
+        "classification",
+        "mediaKind",
+        "sourceRecordIds",
+        "rightsRecordIds",
+        "variantIds",
+        "state"
+      ],
+      "properties": {
+        "mediaId": {
+          "type": "string",
+          "pattern": "^media:[A-Za-z0-9._-]+$"
+        },
+        "ownerEntityId": {
+          "$ref": "#/$defs/TypedRecordId"
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "decorative",
+            "informative",
+            "functional"
+          ]
+        },
+        "mediaKind": {
+          "type": "string",
+          "enum": [
+            "image",
+            "video",
+            "audio",
+            "document",
+            "diagram",
+            "dataset",
+            "model3d",
+            "other"
+          ]
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "rightsRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^rights:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "consentRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^consent:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "variantIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^variant:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "alternativeIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^alternative:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "invalidated",
+            "unavailable"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "PublicationRecord": {
+      "type": "object",
+      "required": [
+        "publicationId",
+        "title",
+        "authors",
+        "venue",
+        "year",
+        "canonicalUrl",
+        "memberIds",
+        "projectIds",
+        "sourceRecordIds",
+        "claimRecordIds",
+        "metadataVerificationState",
+        "state"
+      ],
+      "properties": {
+        "publicationId": {
+          "type": "string",
+          "pattern": "^publication:[A-Za-z0-9._-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "venue": {
+          "type": "string",
+          "minLength": 1
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1900
+        },
+        "doi": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "canonicalUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "memberIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^member:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "projectIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^project:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "figureMediaIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^media:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "claimRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "rightsRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^rights:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "metadataVerificationState": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "pending",
+            "failed"
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "corrected",
+            "retracted",
+            "invalidated"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "RelationRecord": {
+      "type": "object",
+      "required": [
+        "relationId",
+        "endpointIds",
+        "relationKind",
+        "evidenceIds",
+        "claimRecordIds",
+        "sourceRecordIds",
+        "approvalRecordIds",
+        "validityState"
+      ],
+      "properties": {
+        "relationId": {
+          "type": "string",
+          "pattern": "^relation:[A-Za-z0-9._-]+$"
+        },
+        "endpointIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TypedRecordId"
+          },
+          "uniqueItems": true,
+          "minItems": 2
+        },
+        "relationKind": {
+          "type": "string",
+          "enum": [
+            "collaboration",
+            "coordination",
+            "comparison",
+            "contrast",
+            "convergence",
+            "continuation",
+            "contribution",
+            "causal",
+            "citation"
+          ]
+        },
+        "projectIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^project:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "publicationIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^publication:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^evidence:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "claimRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "validityState": {
+          "type": "string",
+          "enum": [
+            "valid",
+            "invalidated",
+            "disputed"
+          ]
+        },
+        "displayCopyId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^copy:[A-Za-z0-9._-]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "PresentationEquivalentRecord": {
+      "type": "object",
+      "required": [
+        "equivalentId",
+        "ownerId",
+        "mode",
+        "preservedRecordIds",
+        "presentationRule",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "equivalentId": {
+          "type": "string",
+          "pattern": "^equivalent:[A-Za-z0-9._-]+$"
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "mobile",
+            "reduced_motion",
+            "static",
+            "print"
+          ]
+        },
+        "preservedRecordIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TypedRecordId"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "presentationRule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "detailsPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "approved",
+            "invalidated"
+          ]
+        },
+        "ownerId": {
+          "$ref": "#/$defs/PresentableOwnerId"
+        }
+      },
+      "additionalProperties": false
+    },
+    "VisualIntegrityRecord": {
+      "type": "object",
+      "required": [
+        "visualIntegrityId",
+        "sourceEvidenceIds",
+        "sourceRecordIds",
+        "claimRecordIds",
+        "variablesAndUnits",
+        "transformationsAggregationFilters",
+        "encodingLegend",
+        "intendedClaimIds",
+        "explicitNonClaimCopyIds",
+        "approvalRecordIds",
+        "scaleAndCoordinateSystem",
+        "uncertaintyAndOmittedDimensions"
+      ],
+      "properties": {
+        "visualIntegrityId": {
+          "type": "string",
+          "pattern": "^visual:[A-Za-z0-9._-]+$"
+        },
+        "sourceEvidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^evidence:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "claimRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "variablesAndUnits": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scaleAndCoordinateSystem": {
+          "type": "string",
+          "minLength": 1
+        },
+        "transformationsAggregationFilters": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uncertaintyAndOmittedDimensions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "encodingLegend": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "representationLinkIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^representation:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "intendedClaimIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "explicitNonClaimCopyIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^copy:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "StateBudgetRecord": {
+      "type": "object",
+      "required": [
+        "stateBudgetId",
+        "identityRecordIds",
+        "objectRecordIds",
+        "relationIds",
+        "claimRecordIds",
+        "detailsFieldsAndAccessPath",
+        "maxAnnotations",
+        "maxActiveSemanticColors",
+        "primaryMotion",
+        "equivalentRecordIds",
+        "mobileHierarchy",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "stateBudgetId": {
+          "type": "string",
+          "pattern": "^state:[A-Za-z0-9._-]+$"
+        },
+        "identityRecordIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TypedRecordId"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "objectRecordIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TypedRecordId"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "relationIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^relation:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "claimRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "detailsFieldsAndAccessPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "maxAnnotations": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "maxActiveSemanticColors": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "primaryMotion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "equivalentRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^equivalent:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "mobileHierarchy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "approved",
+            "invalidated"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "CapsuleRecord": {
+      "type": "object",
+      "required": [
+        "capsuleId",
+        "cardKind",
+        "humanMediaIds",
+        "evidenceIds",
+        "projectIds",
+        "memberIds",
+        "relationIds",
+        "claimRecordIds",
+        "stateBudgetIds",
+        "equivalentRecordIds",
+        "approvalRecordIds",
+        "state",
+        "copyBlockIds",
+        "rightsRecordIds",
+        "consentRecordIds",
+        "mediaIds"
+      ],
+      "properties": {
+        "capsuleId": {
+          "type": "string",
+          "pattern": "^capsule:[A-Za-z0-9._-]+$"
+        },
+        "cardKind": {
+          "type": "string",
+          "enum": [
+            "member_work",
+            "project",
+            "publication",
+            "collaboration"
+          ]
+        },
+        "humanMediaIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^media:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^evidence:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "projectIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^project:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "memberIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^member:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "relationIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^relation:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "claimRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "copyBlockIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^copy:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "publicationIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^publication:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "rightsRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^rights:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "consentRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^consent:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "mediaIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^media:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "visualIntegrityRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^visual:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "stateBudgetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^state:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "equivalentRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^equivalent:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "approved",
+            "inactive",
+            "invalid"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "cardKind": {
+                "const": "publication"
+              }
+            },
+            "required": [
+              "cardKind"
+            ]
+          },
+          "then": {
+            "required": [
+              "publicationIds"
+            ],
+            "properties": {
+              "publicationIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^publication:[A-Za-z0-9._-]+$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "cardKind": {
+                "const": "collaboration"
+              }
+            },
+            "required": [
+              "cardKind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "relationIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^relation:[A-Za-z0-9._-]+$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "PortRecord": {
+      "type": "object",
+      "required": [
+        "portId",
+        "ownerBeatId",
+        "family",
+        "semanticOwnerId",
+        "matchingKey",
+        "role",
+        "compatibilityDirection",
+        "validityState",
+        "sourceRecordIds",
+        "approvalRecordIds"
+      ],
+      "properties": {
+        "portId": {
+          "type": "string",
+          "pattern": "^port:[A-Za-z0-9._-]+$"
+        },
+        "ownerBeatId": {
+          "type": "string",
+          "pattern": "^beat:[A-Za-z0-9._-]+$"
+        },
+        "family": {
+          "type": "string",
+          "enum": [
+            "line",
+            "edge",
+            "plane",
+            "grid",
+            "seam",
+            "axis",
+            "material",
+            "depth",
+            "scale",
+            "semantic_color"
+          ]
+        },
+        "semanticOwnerId": {
+          "$ref": "#/$defs/TypedRecordId"
+        },
+        "matchingKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "entry",
+            "exit",
+            "both"
+          ]
+        },
+        "geometryUnitsOrTransform": {
+          "type": "string",
+          "minLength": 1
+        },
+        "compatibilityDirection": {
+          "type": "string",
+          "enum": [
+            "forward",
+            "reverse",
+            "bidirectional"
+          ]
+        },
+        "supportedMedia": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "dom",
+              "documentary",
+              "precise_2d",
+              "spatial_3d",
+              "mixed"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "supportedViewports": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "desktop",
+              "mobile",
+              "reflow"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "supportedMotionModes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "full",
+              "reduced"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "validityState": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "approved",
+            "invalid"
+          ]
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "NeutralBridgeRecord": {
+      "type": "object",
+      "required": [
+        "bridgeId",
+        "fromPortId",
+        "toPortId",
+        "orientationRule",
+        "contentRule",
+        "viewportRule",
+        "reducedMotionRule",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "bridgeId": {
+          "type": "string",
+          "pattern": "^bridge:[A-Za-z0-9._-]+$"
+        },
+        "fromPortId": {
+          "type": "string",
+          "pattern": "^port:[A-Za-z0-9._-]+$"
+        },
+        "toPortId": {
+          "type": "string",
+          "pattern": "^port:[A-Za-z0-9._-]+$"
+        },
+        "orientationRule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contentRule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "viewportRule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reducedMotionRule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "approved",
+            "invalidated"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "PortCompatibilityRecord": {
+      "type": "object",
+      "required": [
+        "compatibilityId",
+        "fromPortId",
+        "toPortId",
+        "direction",
+        "relationIds",
+        "validatorVersion",
+        "result",
+        "approvalRecordIds",
+        "state",
+        "sourceRecordIds"
+      ],
+      "properties": {
+        "compatibilityId": {
+          "type": "string",
+          "pattern": "^compatibility:[A-Za-z0-9._-]+$"
+        },
+        "fromPortId": {
+          "type": "string",
+          "pattern": "^port:[A-Za-z0-9._-]+$"
+        },
+        "toPortId": {
+          "type": "string",
+          "pattern": "^port:[A-Za-z0-9._-]+$"
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "forward",
+            "reverse",
+            "bidirectional"
+          ]
+        },
+        "relationIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^relation:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "bridgeId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^bridge:[A-Za-z0-9._-]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "validatorVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result": {
+          "type": "string",
+          "enum": [
+            "compatible",
+            "incompatible"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "approved",
+            "invalidated"
+          ]
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "ReleaseManifest": {
+      "type": "object",
+      "required": [
+        "releaseId",
+        "schemaVersion",
+        "mainlinePathId",
+        "mainlinePathVersion",
+        "assignmentIds",
+        "recordSetEnvelopeVersion",
+        "recordSetChecksum",
+        "recordIds",
+        "validationArtifactIds",
+        "selectedAt",
+        "approvalRecordIds",
+        "state",
+        "canonicalization"
+      ],
+      "properties": {
+        "releaseId": {
+          "type": "string",
+          "pattern": "^release:[A-Za-z0-9._-]+$"
+        },
+        "schemaVersion": {
+          "type": "string",
+          "const": "2.1.0"
+        },
+        "mainlinePathId": {
+          "type": "string",
+          "pattern": "^path:[A-Za-z0-9._-]+$"
+        },
+        "mainlinePathVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assignmentIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^assignment:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "maxItems": 6
+        },
+        "recordSetEnvelopeVersion": {
+          "type": "string",
+          "const": "record-set-envelope/1"
+        },
+        "recordSetChecksum": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "recordIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TypedRecordId"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "validationArtifactIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^validation:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "selectedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "approved",
+            "published",
+            "withdrawn",
+            "superseded"
+          ]
+        },
+        "canonicalization": {
+          "type": "string",
+          "const": "RFC8785-JCS"
+        },
+        "supersedesReleaseId": {
+          "type": "string",
+          "pattern": "^release:[A-Za-z0-9._-]+$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "TypedRecordId": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^source:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^approval:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^domain:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^member:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^project:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^evidence:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^claim:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^copy:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^rights:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^consent:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^media:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^variant:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^alternative:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^publication:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^relation:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^equivalent:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^visual:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^state:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^capsule:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^representation:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^beat:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^slot:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^assignment:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^port:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^bridge:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^compatibility:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^handoff:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^path:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^release:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^transition:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^validation:[A-Za-z0-9._-]+$"
+        }
+      ]
+    },
+    "TransitionBehaviorRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "transitionBehaviorId",
+        "forwardBehavior",
+        "reverseBehavior",
+        "reducedMotionEquivalentId",
+        "mobileEquivalentId",
+        "sourceRecordIds",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "transitionBehaviorId": {
+          "type": "string",
+          "pattern": "^transition:[A-Za-z0-9._-]+$"
+        },
+        "forwardBehavior": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reverseBehavior": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reducedMotionEquivalentId": {
+          "type": "string",
+          "pattern": "^equivalent:[A-Za-z0-9._-]+$"
+        },
+        "mobileEquivalentId": {
+          "type": "string",
+          "pattern": "^equivalent:[A-Za-z0-9._-]+$"
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "approved",
+            "invalidated"
+          ]
+        }
+      }
+    },
+    "ValidationArtifactRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "validationArtifactId",
+        "artifactType",
+        "locator",
+        "sha256",
+        "generatedAt",
+        "owner",
+        "state"
+      ],
+      "properties": {
+        "validationArtifactId": {
+          "type": "string",
+          "pattern": "^validation:[A-Za-z0-9._-]+$"
+        },
+        "artifactType": {
+          "type": "string",
+          "enum": [
+            "schema",
+            "referential_integrity",
+            "accessibility",
+            "performance",
+            "editorial",
+            "rights_consent",
+            "review",
+            "visual",
+            "interaction"
+          ]
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "generatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "owner": {
+          "type": "string",
+          "minLength": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "valid",
+            "superseded",
+            "invalidated"
+          ]
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      }
+    },
+    "ApprovableRecordId": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^source:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^domain:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^member:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^project:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^evidence:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^claim:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^copy:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^rights:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^consent:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^media:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^variant:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^alternative:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^publication:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^relation:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^equivalent:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^visual:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^state:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^capsule:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^representation:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^beat:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^slot:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^assignment:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^port:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^bridge:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^compatibility:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^handoff:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^path:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^release:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^transition:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^validation:[A-Za-z0-9._-]+$"
+        }
+      ]
+    },
+    "RepresentationLinkRecord": {
+      "type": "object",
+      "required": [
+        "representationLinkId",
+        "entityId",
+        "fromRepresentationIds",
+        "toRepresentationIds",
+        "linkKind",
+        "preservedEncoding",
+        "transformRule",
+        "intendedClaimIds",
+        "explicitNonClaimCopyIds",
+        "sourceRecordIds",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "representationLinkId": {
+          "type": "string",
+          "pattern": "^representation:[A-Za-z0-9._-]+$"
+        },
+        "entityId": {
+          "$ref": "#/$defs/TypedRecordId"
+        },
+        "fromRepresentationIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TypedRecordId"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "toRepresentationIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TypedRecordId"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "linkKind": {
+          "type": "string",
+          "enum": [
+            "same_entity_projection",
+            "flattening",
+            "slicing",
+            "embedding",
+            "preserved_encoding",
+            "alternate_scale"
+          ]
+        },
+        "preservedEncoding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "transformRule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "intendedClaimIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "invalidated"
+          ]
+        },
+        "explicitNonClaimCopyIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^copy:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "MainlineBeatRecord": {
+      "type": "object",
+      "required": [
+        "beatId",
+        "ordinal",
+        "beatKey",
+        "progressStart",
+        "progressEnd",
+        "narrativeFunction",
+        "primaryMediaMode",
+        "claimRecordIds",
+        "sourceRecordIds",
+        "explicitNonClaimCopyIds",
+        "entryPortIds",
+        "exitPortIds",
+        "stateBudgetIds",
+        "equivalentRecordIds",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "beatId": {
+          "type": "string",
+          "pattern": "^beat:[A-Za-z0-9._-]+$"
+        },
+        "ordinal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "beatKey": {
+          "type": "string",
+          "enum": [
+            "intent",
+            "transport",
+            "machine",
+            "representation",
+            "attention",
+            "action",
+            "collective"
+          ]
+        },
+        "progressStart": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "progressEnd": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "narrativeFunction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "primaryMediaMode": {
+          "type": "string",
+          "enum": [
+            "dom",
+            "documentary",
+            "precise_2d",
+            "spatial_3d",
+            "mixed"
+          ]
+        },
+        "claimRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "entryPortIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^port:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "exitPortIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^port:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "stateBudgetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^state:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "equivalentRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^equivalent:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "approved",
+            "invalid",
+            "superseded"
+          ]
+        },
+        "visibleLabelCopyId": {
+          "type": "string",
+          "pattern": "^copy:[A-Za-z0-9._-]+$"
+        },
+        "explicitNonClaimCopyIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^copy:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "CardInsertionSlotRecord": {
+      "type": "object",
+      "required": [
+        "slotId",
+        "beatId",
+        "ordinalWithinBeat",
+        "eligibleDomainTagIds",
+        "allowedCardKinds",
+        "screenRegion",
+        "maxAssignments",
+        "stateBudgetIds",
+        "equivalentRecordIds",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "slotId": {
+          "type": "string",
+          "pattern": "^slot:[A-Za-z0-9._-]+$"
+        },
+        "beatId": {
+          "type": "string",
+          "pattern": "^beat:[A-Za-z0-9._-]+$"
+        },
+        "ordinalWithinBeat": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "eligibleDomainTagIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^domain:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "allowedCardKinds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "member_work",
+              "project",
+              "publication",
+              "collaboration"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "screenRegion": {
+          "type": "string",
+          "enum": [
+            "edge_start",
+            "edge_end",
+            "contextual_safe_area"
+          ]
+        },
+        "maxAssignments": {
+          "type": "integer",
+          "const": 1
+        },
+        "stateBudgetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^state:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "equivalentRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^equivalent:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "approved",
+            "inactive",
+            "invalid"
+          ]
+        },
+        "eligibilityRuleCopyId": {
+          "type": "string",
+          "pattern": "^copy:[A-Za-z0-9._-]+$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "OverlayCardAssignmentRecord": {
+      "type": "object",
+      "required": [
+        "assignmentId",
+        "slotId",
+        "capsuleId",
+        "domainTagIds",
+        "rationaleClaimIds",
+        "sourceRecordIds",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "assignmentId": {
+          "type": "string",
+          "pattern": "^assignment:[A-Za-z0-9._-]+$"
+        },
+        "slotId": {
+          "type": "string",
+          "pattern": "^slot:[A-Za-z0-9._-]+$"
+        },
+        "capsuleId": {
+          "type": "string",
+          "pattern": "^capsule:[A-Za-z0-9._-]+$"
+        },
+        "domainTagIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^domain:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "rationaleClaimIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "approved",
+            "inactive",
+            "invalid"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "MainlineTransitionRecord": {
+      "type": "object",
+      "required": [
+        "handoffId",
+        "fromBeatId",
+        "toBeatId",
+        "claimRecordIds",
+        "sourceRecordIds",
+        "explicitNonClaimCopyIds",
+        "fromPortId",
+        "toPortId",
+        "compatibilityId",
+        "stateBudgetIds",
+        "equivalentRecordIds",
+        "transitionBehaviorId",
+        "approvalRecordIds",
+        "state"
+      ],
+      "properties": {
+        "handoffId": {
+          "type": "string",
+          "pattern": "^handoff:[A-Za-z0-9._-]+$"
+        },
+        "fromBeatId": {
+          "type": "string",
+          "pattern": "^beat:[A-Za-z0-9._-]+$"
+        },
+        "toBeatId": {
+          "type": "string",
+          "pattern": "^beat:[A-Za-z0-9._-]+$"
+        },
+        "claimRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^claim:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "sourceRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^source:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "fromPortId": {
+          "type": "string",
+          "pattern": "^port:[A-Za-z0-9._-]+$"
+        },
+        "toPortId": {
+          "type": "string",
+          "pattern": "^port:[A-Za-z0-9._-]+$"
+        },
+        "compatibilityId": {
+          "type": "string",
+          "pattern": "^compatibility:[A-Za-z0-9._-]+$"
+        },
+        "bridgeId": {
+          "type": "string",
+          "pattern": "^bridge:[A-Za-z0-9._-]+$"
+        },
+        "visualIntegrityRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^visual:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "representationLinkIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^representation:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true
+        },
+        "stateBudgetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^state:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "equivalentRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^equivalent:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "transitionBehaviorId": {
+          "type": "string",
+          "pattern": "^transition:[A-Za-z0-9._-]+$"
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "approved",
+            "invalid",
+            "superseded"
+          ]
+        },
+        "explicitNonClaimCopyIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^copy:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "MainlinePathRecord": {
+      "type": "object",
+      "required": [
+        "mainlinePathId",
+        "version",
+        "storyboardVersion",
+        "beatIds",
+        "handoffIds",
+        "slotIds",
+        "selectionState",
+        "approvalRecordIds"
+      ],
+      "properties": {
+        "mainlinePathId": {
+          "type": "string",
+          "pattern": "^path:[A-Za-z0-9._-]+$"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "storyboardVersion": {
+          "type": "string",
+          "const": "authored-signal-descent-v1"
+        },
+        "beatIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^beat:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 7,
+          "maxItems": 7
+        },
+        "handoffIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^handoff:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 6,
+          "maxItems": 6
+        },
+        "slotIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^slot:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "maxItems": 6
+        },
+        "selectionState": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "approved",
+            "superseded",
+            "invalid"
+          ]
+        },
+        "approvalRecordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^approval:[A-Za-z0-9._-]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "PresentableOwnerId": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^beat:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^capsule:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^slot:[A-Za-z0-9._-]+$"
+        },
+        {
+          "type": "string",
+          "pattern": "^handoff:[A-Za-z0-9._-]+$"
+        }
+      ]
+    }
+  }
+}

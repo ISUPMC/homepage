@@ -1,0 +1,19 @@
+{
+  "name": "ultra-precision-model-control-society-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "generate": "python3 scripts/generate_prototype_content.py",
+    "validate": "python3 scripts/validate_prototype.py",
+    "test": "python3 scripts/generate_prototype_content.py && node --test tests/*.test.js && python3 scripts/validate_prototype.py && python3 scripts/build_fonts.py --check",
+    "serve": "python3 -m http.server 4175 --bind 127.0.0.1",
+    "build": "python3 scripts/build_site.py",
+    "preview": "python3 -m http.server 4174 --bind 127.0.0.1 --directory dist",
+    "test:layout": "python scripts/check_layout.py",
+    "test:notes": "python scripts/check_note_motion.py",
+    "test:journey": "python scripts/check_journey.py",
+    "test:staging": "python scripts/check_staging.py",
+    "verify": "python scripts/verify_site.py"
+  }
+}

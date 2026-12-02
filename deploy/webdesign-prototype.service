@@ -1,0 +1,22 @@
+[Unit]
+Description=Ultra Precision Model Control Society public static build
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/jihoon/web_design_project
+ExecStart=/usr/bin/python3 /home/jihoon/web_design_project/deploy/serve.py --bind 0.0.0.0 --port 4173 --directory /home/jihoon/web_design_project/dist
+Restart=always
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+RestrictAddressFamilies=AF_INET AF_INET6
+LockPersonality=true
+RestrictSUIDSGID=true
+
+[Install]
+WantedBy=default.target

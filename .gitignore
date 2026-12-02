@@ -1,0 +1,39 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Package and language environments
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated builds and test output
+dist/
+build/
+coverage/
+test-results/
+playwright-report/
+qa/
+
+# Tool and editor state
+.worktrees/
+.wrangler/
+.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.turbo/
+.vscode/
+.idea/
+*.log
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local reference downloads and large media research
+research/frames/
+research/videos/
+research/downloads/

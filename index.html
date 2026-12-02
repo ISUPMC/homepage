@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1f0ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141512" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="초정밀모델제어학회: 질문 하나가 네트워크와 데이터센터, GPU와 커널, 모델 내부를 지나 답이 되기까지를 그림으로 따라갑니다.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'">
+  <title>초정밀모델제어학회</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23111210' d='M2 2h12v12H2z'/%3E%3C/svg%3E">
+  <script src="./src/theme.js"></script>
+  <link rel="preload" href="./assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/pretendard.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/ibm-plex-mono-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./src/styles.css">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#transcript">텍스트로 건너뛰기 / Skip to text</a>
+  <div id="load-error" class="load-error" role="alert" hidden>
+    <strong>내용을 불러오지 못했습니다 / Content unavailable</strong>
+    <span>연결을 확인한 뒤 다시 시도하세요.</span>
+    <button id="reload-control" type="button">다시 시도 / Retry</button>
+  </div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="초정밀모델제어학회, top">
+      <span class="wordmark-ko">초정밀모델제어학회</span>
+      <span class="wordmark-en" lang="en">ULTRA-PRECISION MODEL CONTROL SOCIETY</span>
+    </a>
+    <div class="journey-status">
+      <span id="beat-counter" aria-hidden="true">01 / 09</span>
+      <progress id="journey-progress" max="1" value="0" aria-label="Journey progress"></progress>
+      <span id="beat-live" class="sr-only" aria-live="polite"></span>
+      <button id="motion-control" class="motion-control" type="button" aria-pressed="true" aria-label="Automatic scrolling / 자동 스크롤"><span class="control-icon" data-icon="pause" aria-hidden="true"></span><span class="control-label">Pause</span></button>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode / 다크 모드로 전환">
+        <span class="theme-toggle-icon" aria-hidden="true"></span>
+        <span class="theme-toggle-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="beat-nav" aria-label="단계 / Chapters" lang="ko">
+    <ol>
+      <li><button type="button" data-chapter="intent" data-progress="0" lang="en"><span>01</span>Question</button></li>
+      <li><button type="button" data-chapter="transport" data-progress="0.0904761905" lang="en"><span>02</span>Network</button></li>
+      <li><button type="button" data-chapter="infrastructure" data-progress="0.2142857143" lang="en"><span>03</span>Data center</button></li>
+      <li><button type="button" data-chapter="architecture" data-progress="0.3857142857" lang="en"><span>04</span>GPU</button></li>
+      <li><button type="button" data-chapter="kernels" data-progress="0.5485714286" lang="en"><span>05</span>Kernel</button></li>
+      <li><button type="button" data-chapter="encoding" data-progress="0.6428571429" lang="en"><span>06</span>Encoding</button></li>
+      <li><button type="button" data-chapter="attention" data-progress="0.7476190476" lang="en"><span>07</span>Attention</button></li>
+      <li><button type="button" data-chapter="action" data-progress="0.8619047619" lang="en"><span>08</span>Review</button></li>
+      <li><button type="button" data-chapter="collective" data-progress="0.9571428571" lang="en"><span>09</span>Society</button></li>
+    </ol>
+  </nav>
+
+  <main id="top">
+    <section id="journey" class="journey" aria-labelledby="journey-title">
+      <h1 id="journey-title" class="sr-only" lang="en">How one question moves through a model system</h1>
+      <div id="stage" class="stage" aria-hidden="true">
+        <div class="stage-grid"></div>
+        <div id="carrier" class="carrier"><span class="carrier-head"></span></div>
+
+        <section class="scene scene-intent" data-scene="intent">
+          <div class="intent-field">
+            <p id="intent-copy" class="intent-copy"></p>
+            <div class="intent-fragments" aria-hidden="true">
+              <span>question</span><span>scope</span><span>send</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="scene scene-transport" data-scene="transport" lang="en">
+          <div class="scene-view">
+            <svg class="sequence" role="presentation"></svg>
+          </div>
+        </section>
+
+        <section class="scene scene-machine" data-scene="machine" lang="en">
+          <div class="facility-section">
+            <div class="facility-tray"><i></i><i></i><i></i></div>
+            <div class="rack-bank rack-bank-left">
+              <div class="facility-rack" data-rack="01" data-pair="2"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="facility-rack" data-rack="02" data-pair="1"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="facility-rack" data-rack="03" data-pair="0"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="facility-aisle"></div>
+            <div class="rack-bank rack-bank-right">
+              <div class="facility-rack is-selected" data-rack="04" data-pair="0"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="facility-rack" data-rack="05" data-pair="1"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="facility-rack" data-rack="06" data-pair="2"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="fabric-section">
+            <svg id="fabric-diagram" viewBox="0 0 1000 520" role="presentation">
+              <g id="nvlink-lines" class="nvlink-lines"></g>
+              <g id="fabric-nodes" class="fabric-nodes"></g>
+              <g id="nccl-panel" class="nccl-panel"></g>
+            </svg>
+          </div>
+          <div class="machine-section">
+            <div class="board-plane"></div>
+            <div class="package-assembly">
+              <div class="package-shell">
+                <div class="hbm-stack hbm-left"><i></i><i></i><i></i><i></i></div>
+                <div class="compute-die"><span class="iod"><b></b><b></b></span><span class="iod"><b></b><b></b></span><span class="iod"><b></b><b></b></span><span class="iod"><b></b><b></b></span></div>
+                <div class="hbm-stack hbm-right"><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <div class="package-labels"><span data-label="hbm">HBM stacks</span><span data-label="compute">Compute dies on I/O dies</span></div>
+          </div>
+          <div class="logic-section">
+            <div class="logic-viewport">
+              <svg id="logic-diagram" role="presentation" aria-label="Simplified datapath of a tiled matrix multiply"></svg>
+            </div>
+          </div>
+          <div class="execution-section">
+            <div class="execution-grid">
+              <div class="execution-source">
+                <p class="execution-region-label"><a href="examples/tiled_matmul.cu" target="_blank" rel="noopener" tabindex="-1">tiled_matmul.cu</a><small>FP32, 16 × 16 tiles</small></p>
+                <pre class="execution-code"><code><span data-op="0" data-stages="0" data-duration-weight="1">#<em class="cuda-keyword">include</em> &lt;math.h&gt;</span><span data-op="1" data-stages="0" data-duration-weight="1">#<em class="cuda-keyword">define</em> TILE 16</span><span data-op="2" data-stages="0" data-duration-weight="1"><em class="cuda-comment">// Row-major: C[M,N] = A[M,K] * B[K,N]</em></span><span data-op="3" data-stages="0" data-duration-weight="1"><em class="cuda-comment">// blockDim must be dim3(TILE, TILE).</em></span><span data-op="4" data-stages="0" data-duration-weight="1"><em class="cuda-keyword">__global__</em> <em class="cuda-keyword">void</em> matmul_tiled_fp32(</span><span data-op="5" data-stages="0" data-duration-weight="1">    <em class="cuda-keyword">const</em> <em class="cuda-keyword">float</em>* <em class="cuda-keyword">__restrict__</em> A,</span><span data-op="6" data-stages="0" data-duration-weight="1">    <em class="cuda-keyword">const</em> <em class="cuda-keyword">float</em>* <em class="cuda-keyword">__restrict__</em> B,</span><span data-op="7" data-stages="0" data-duration-weight="1">    <em class="cuda-keyword">float</em>* <em class="cuda-keyword">__restrict__</em> C,</span><span data-op="8" data-stages="0" data-duration-weight="1">    <em class="cuda-keyword">int</em> M, <em class="cuda-keyword">int</em> N, <em class="cuda-keyword">int</em> K) {</span><span data-op="9" data-stages="0" data-duration-weight="1">  <em class="cuda-keyword">__shared__</em> <em class="cuda-keyword">float</em> As[TILE][TILE];</span><span data-op="10" data-stages="0" data-duration-weight="1">  <em class="cuda-keyword">__shared__</em> <em class="cuda-keyword">float</em> Bs[TILE][TILE];</span><span data-op="11" data-stages="0" data-duration-weight="1">  <em class="cuda-keyword">const</em> <em class="cuda-keyword">int</em> tx = <em class="cuda-keyword">int</em>(threadIdx.x);</span><span data-op="12" data-stages="0" data-duration-weight="1">  <em class="cuda-keyword">const</em> <em class="cuda-keyword">int</em> ty = <em class="cuda-keyword">int</em>(threadIdx.y);</span><span data-op="13" data-stages="0" data-duration-weight="2" data-emphasis="index">  <em class="cuda-keyword">const</em> <em class="cuda-keyword">int</em> row = <em class="cuda-keyword">int</em>(blockIdx.y) * blockDim.y + ty;</span><span data-op="14" data-stages="0" data-duration-weight="1">  <em class="cuda-keyword">const</em> <em class="cuda-keyword">int</em> col = <em class="cuda-keyword">int</em>(blockIdx.x) * blockDim.x + tx;</span><span data-op="15" data-stages="0" data-duration-weight="1">  <em class="cuda-keyword">float</em> acc = 0.0f;</span><span data-op="16" data-stages="0" data-duration-weight="1">  <em class="cuda-keyword">const</em> <em class="cuda-keyword">int</em> tileCount = (K + TILE - 1) / TILE;</span><span data-op="17" data-stages="0" data-duration-weight="1">  <em class="cuda-keyword">for</em> (<em class="cuda-keyword">int</em> tile = 0; tile &lt; tileCount; ++tile) {</span><span data-op="18" data-stages="1" data-duration-weight="1"><em class="cuda-comment">    // load one A and one B element per thread.</em></span><span data-op="19" data-stages="1" data-duration-weight="1">    <em class="cuda-keyword">const</em> <em class="cuda-keyword">int</em> tileBase = tile * TILE;</span><span data-op="20" data-stages="1" data-duration-weight="1">    <em class="cuda-keyword">const</em> <em class="cuda-keyword">int</em> aCol = tileBase + tx;</span><span data-op="21" data-stages="1" data-duration-weight="1">    <em class="cuda-keyword">const</em> <em class="cuda-keyword">int</em> bRow = tileBase + ty;</span><span data-op="22" data-stages="1" data-duration-weight="1">    As[ty][tx] =</span><span data-op="23" data-stages="1" data-duration-weight="2" data-emphasis="predicate">        (row &lt; M &amp;&amp; aCol &lt; K) ? A[row * K + aCol] : 0.0f;</span><span data-op="24" data-stages="1" data-duration-weight="1">    Bs[ty][tx] =</span><span data-op="25" data-stages="1" data-duration-weight="1">        (bRow &lt; K &amp;&amp; col &lt; N) ? B[bRow * N + col] : 0.0f;</span><span data-op="26" data-stages="2" data-duration-weight="1"><em class="cuda-comment">    // every thread reaches this barrier.</em></span><span data-op="27" data-stages="2" data-duration-weight="3" data-emphasis="compute">    <em class="cuda-call">__syncthreads</em>();</span><span data-op="28" data-stages="3" data-duration-weight="1"><em class="cuda-comment">    // reuse both tiles for TILE FP32 products.</em></span><span data-op="29" data-stages="3" data-duration-weight="1">    <em class="cuda-keyword">for</em> (<em class="cuda-keyword">int</em> k = 0; k &lt; TILE; ++k) {</span><span data-op="30" data-stages="3" data-duration-weight="2" data-emphasis="compute">      acc = <em class="cuda-call">fmaf</em>(As[ty][k], Bs[k][tx], acc);</span><span data-op="31" data-stages="3" data-duration-weight="1">    }</span><span data-op="32" data-stages="3" data-duration-weight="3" data-emphasis="compute">    <em class="cuda-call">__syncthreads</em>();</span><span data-op="33" data-stages="3" data-duration-weight="1">  }</span><span data-op="34" data-stages="4" data-duration-weight="1"><em class="cuda-comment">  // store only an in-range output coordinate.</em></span><span data-op="35" data-stages="4" data-duration-weight="1">  <em class="cuda-keyword">if</em> (row &lt; M &amp;&amp; col &lt; N) {</span><span data-op="36" data-stages="4" data-duration-weight="1">    C[row * N + col] = acc;</span><span data-op="37" data-stages="4" data-duration-weight="1">  }</span><span data-op="38" data-stages="4" data-duration-weight="1">}</span></code></pre>
+              </div>
+              <div class="execution-phases">
+                <svg class="tiling" role="presentation"></svg>
+                <ol class="execution-flow">
+                  <li data-stage="0">map block to C tile</li>
+                  <li data-stage="1">load A and B tiles</li>
+                  <li data-stage="2">sync threads</li>
+                  <li data-stage="3">multiply-add along K</li>
+                  <li data-stage="4">store in bounds</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="scene scene-representation" data-scene="representation" lang="en">
+          <div class="scene-view">
+            <svg class="embedding" role="presentation" aria-label="Two text pieces, two image patches and two audio windows, each projected into one of six vectors"></svg>
+          </div>
+        </section>
+
+        <section class="scene scene-attention" data-scene="attention">
+          <div class="scene-view">
+            <svg class="attention-plate" role="presentation" aria-label="Causal attention: query n can use keys and values 1 to n; later positions are masked"></svg>
+          </div>
+        </section>
+
+        <section class="scene scene-action" data-scene="action">
+          <div class="scene-view">
+            <svg class="review-plate" role="presentation" aria-label="The output stops at a review step marked VERIFY; a person decides whether it is used"></svg>
+          </div>
+        </section>
+
+        <section class="scene scene-collective" data-scene="collective">
+          <div class="collective-title">
+            <span class="collective-ko">초정밀<br>모델제어<br>학회</span>
+            <span class="collective-en">ULTRA-PRECISION<br>MODEL CONTROL<br>SOCIETY</span>
+          </div>
+          <div id="research-areas-visual" class="research-areas-visual" lang="en">
+            <p>Research areas</p>
+            <ul data-research-areas></ul>
+          </div>
+          <div class="member-rail">
+            <div class="empty-record"><b>MEMBERS</b><span>0 records</span></div>
+            <div class="record-columns" aria-hidden="true"><span>name</span><span>affiliation</span><span>work</span></div>
+            <div class="empty-slot"></div><div class="empty-slot"></div>
+          </div>
+        </section>
+
+      </div>
+    </section>
+
+    <section id="transcript" class="transcript" aria-labelledby="transcript-title">
+      <header class="transcript-header">
+        <p>텍스트 버전 / TEXT VERSION</p>
+        <h2 id="transcript-title">텍스트로 읽기</h2>
+        <p>위 그림과 같은 내용을 움직임 없이 차례대로 읽을 수 있습니다. 각 단계의 근거가 된 문서를 함께 적었습니다.</p>
+      </header>
+      <section class="work-index" aria-labelledby="work-index-title">
+        <p class="work-index-label">연구 분야 / RESEARCH AREAS</p>
+        <div class="work-index-areas" lang="en">
+          <h2 id="work-index-title">Research areas</h2>
+          <ul data-research-areas></ul>
+        </div>
+      </section>
+      <ol id="beat-transcript" class="transcript-list"></ol>
+      <section id="sources" class="sources" aria-labelledby="sources-title">
+        <div>
+          <p>출처 / SOURCES</p>
+          <h2 id="sources-title">출처</h2>
+        </div>
+        <ol id="source-list"></ol>
+      </section>
+    </section>
+  </main>
+  <noscript><p class="noscript">그림을 보려면 JavaScript가 필요합니다. <a href="./reading.html">텍스트 버전</a>에서 같은 내용을 읽을 수 있습니다.</p></noscript>
+</body>
+</html>
